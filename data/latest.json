@@ -1,0 +1,6048 @@
+{
+ "univs": {
+  "gwangju": {
+   "ok": true,
+   "quota": 1351,
+   "applicants": 6525,
+   "ratio": 4.83,
+   "ratio_shown": 4.83,
+   "page_ts": null,
+   "types": [
+    {
+     "group": null,
+     "name": "학생부교과(일반학생)",
+     "quota": 917,
+     "quota_text": "917",
+     "applicants": 4890,
+     "ratio": 5.33
+    },
+    {
+     "group": null,
+     "name": "학생부교과(나눔인재)",
+     "quota": 189,
+     "quota_text": "189",
+     "applicants": 496,
+     "ratio": 2.62
+    },
+    {
+     "group": null,
+     "name": "학생부교과(지역학생)",
+     "quota": 114,
+     "quota_text": "114",
+     "applicants": 532,
+     "ratio": 4.67
+    },
+    {
+     "group": null,
+     "name": "실기/실적(실기일반)",
+     "quota": 44,
+     "quota_text": "44",
+     "applicants": 179,
+     "ratio": 4.07
+    },
+    {
+     "group": null,
+     "name": "학생부교과(수급자ㆍ차상위)[정원외]",
+     "quota": 72,
+     "quota_text": "72",
+     "applicants": 350,
+     "ratio": 4.86
+    },
+    {
+     "group": null,
+     "name": "학생부교과(성인학습자)",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 30,
+     "ratio": 2.0
+    },
+    {
+     "group": null,
+     "name": "학생부교과(성인학습자)[정원외]",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 48,
+     "ratio": null
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "보건복지대학",
+     "unit": "간호학과 [간호교육인증]",
+     "quota": 152,
+     "quota_text": "152",
+     "applicants": 982,
+     "ratio": 6.46
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "보건복지대학",
+     "unit": "작업치료학과 [WFOT교육인증]",
+     "quota": 36,
+     "quota_text": "36",
+     "applicants": 176,
+     "ratio": 4.89
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "보건복지대학",
+     "unit": "보건행정학과 [보건의료정보관리교육인증]",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 97,
+     "ratio": 4.22
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "보건복지대학",
+     "unit": "사회복지학부(사회복지학, 가족복지학, 노인ㆍ장애인복지학)",
+     "quota": 45,
+     "quota_text": "45",
+     "applicants": 234,
+     "ratio": 5.2
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "보건복지대학",
+     "unit": "식품영양학과",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 64,
+     "ratio": 3.37
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "보건복지대학",
+     "unit": "응급구조학과 [국제응급구조사협회 전문교육기관 지정]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 288,
+     "ratio": 9.6
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "보건복지대학",
+     "unit": "반려동물보건산업학과",
+     "quota": 27,
+     "quota_text": "27",
+     "applicants": 160,
+     "ratio": 5.93
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "스포츠과학부(축구, 운동과학)",
+     "quota": 39,
+     "quota_text": "39",
+     "applicants": 144,
+     "ratio": 3.69
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "태권도학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 42,
+     "ratio": 8.4
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "시각영상디자인학과 [문화예술교육사]",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 133,
+     "ratio": 5.78
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "인테리어디자인학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 81,
+     "ratio": 4.05
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "패션주얼리디자인학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 112,
+     "ratio": 7.47
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "뷰티미용학과 [교직]",
+     "quota": 32,
+     "quota_text": "32",
+     "applicants": 247,
+     "ratio": 7.72
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "사진영상미디어학과 [문화예술교육사]",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 98,
+     "ratio": 8.91
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "문예창작과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 138,
+     "ratio": 8.63
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "항공서비스학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 64,
+     "ratio": 4.27
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "문화산업대학",
+     "unit": "호텔조리제과제빵학과",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 232,
+     "ratio": 7.73
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "유아교육과 [사범계열]",
+     "quota": 45,
+     "quota_text": "45",
+     "applicants": 191,
+     "ratio": 4.24
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "교육상담학과 [전일제]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 43,
+     "ratio": 2.87
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "심리학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 86,
+     "ratio": 5.73
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "경찰행정학과",
+     "quota": 32,
+     "quota_text": "32",
+     "applicants": 152,
+     "ratio": 4.75
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "소방행정학과",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 152,
+     "ratio": 6.61
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "문헌정보학과 [교직]",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 138,
+     "ratio": 6.0
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "경영학과 [전일제]",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 134,
+     "ratio": 6.7
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "회계세무학과 [전일제]",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 55,
+     "ratio": 2.89
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "인문사회과학대학",
+     "unit": "무역유통학과 [전일제]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 34,
+     "ratio": 2.27
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "공과대학",
+     "unit": "건축학과(5년제) [건축학교육전문학위인증]",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 74,
+     "ratio": 3.22
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "공과대학",
+     "unit": "건축공학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 43,
+     "ratio": 2.87
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "공과대학",
+     "unit": "컴퓨터공학과",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 66,
+     "ratio": 3.47
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "공과대학",
+     "unit": "전기공학과",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 202,
+     "ratio": 8.78
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "공과대학",
+     "unit": "토목공학과 [전일제]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 57,
+     "ratio": 3.8
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "공과대학",
+     "unit": "기계자동차공학과",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 104,
+     "ratio": 6.12
+    },
+    {
+     "type": "학생부교과(일반학생)",
+     "college": "AI앙트십대학",
+     "unit": "창의융합학부 [군장병/재직자 과정]",
+     "quota": 60,
+     "quota_text": "60",
+     "applicants": 67,
+     "ratio": 1.12
+    },
+    {
+     "type": "학생부교과(나눔인재)",
+     "college": "보건복지대학",
+     "unit": "사회복지학부(사회복지학, 가족복지학, 노인ㆍ장애인복지학) (+3개 학과 광역)",
+     "quota": 39,
+     "quota_text": "39",
+     "applicants": 74,
+     "ratio": 1.9,
+     "subunits": [
+      "식품영양학과",
+      "응급구조학과 [국제응급구조사협회 전문교육기관 지정]",
+      "반려동물보건산업학과"
+     ]
+    },
+    {
+     "type": "학생부교과(나눔인재)",
+     "college": "문화산업대학",
+     "unit": "스포츠과학부(축구, 운동과학) (+6개 학과 광역)",
+     "quota": 55,
+     "quota_text": "55",
+     "applicants": 180,
+     "ratio": 3.27,
+     "subunits": [
+      "태권도학과",
+      "시각영상디자인학과 [문화예술교육사]",
+      "인테리어디자인학과",
+      "패션주얼리디자인학과",
+      "뷰티미용학과 [교직]",
+      "사진영상미디어학과 [문화예술교육사]"
+     ]
+    },
+    {
+     "type": "학생부교과(나눔인재)",
+     "college": "문화산업대학",
+     "unit": "문예창작과 (+2개 학과 광역)",
+     "quota": 21,
+     "quota_text": "21",
+     "applicants": 49,
+     "ratio": 2.33,
+     "subunits": [
+      "항공서비스학과",
+      "호텔조리제과제빵학과"
+     ]
+    },
+    {
+     "type": "학생부교과(나눔인재)",
+     "college": "인문사회과학대학",
+     "unit": "교육상담학과 [전일제] (+7개 학과 광역)",
+     "quota": 48,
+     "quota_text": "48",
+     "applicants": 132,
+     "ratio": 2.75,
+     "subunits": [
+      "심리학과",
+      "경찰행정학과",
+      "소방행정학과",
+      "문헌정보학과 [교직]",
+      "경영학과 [전일제]",
+      "회계세무학과 [전일제]",
+      "무역유통학과 [전일제]"
+     ]
+    },
+    {
+     "type": "학생부교과(나눔인재)",
+     "college": "공과대학",
+     "unit": "건축공학과 (+4개 학과 광역)",
+     "quota": 26,
+     "quota_text": "26",
+     "applicants": 61,
+     "ratio": 2.35,
+     "subunits": [
+      "컴퓨터공학과",
+      "전기공학과",
+      "토목공학과 [전일제]",
+      "기계자동차공학과"
+     ]
+    },
+    {
+     "type": "학생부교과(지역학생)",
+     "college": "보건복지대학",
+     "unit": "간호학과 [간호교육인증]",
+     "quota": 70,
+     "quota_text": "70",
+     "applicants": 329,
+     "ratio": 4.7
+    },
+    {
+     "type": "학생부교과(지역학생)",
+     "college": "보건복지대학",
+     "unit": "작업치료학과 [WFOT교육인증]",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 60,
+     "ratio": 6.67
+    },
+    {
+     "type": "학생부교과(지역학생)",
+     "college": "보건복지대학",
+     "unit": "보건행정학과 [보건의료정보관리교육인증]",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 55,
+     "ratio": 4.58
+    },
+    {
+     "type": "학생부교과(지역학생)",
+     "college": "인문사회과학대학",
+     "unit": "유아교육과 [사범계열]",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 50,
+     "ratio": 4.55
+    },
+    {
+     "type": "학생부교과(지역학생)",
+     "college": "공과대학",
+     "unit": "건축학과(5년제) [건축학교육전문학위인증]",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 38,
+     "ratio": 3.17
+    },
+    {
+     "type": "실기/실적(실기일반)",
+     "college": "문화산업대학",
+     "unit": "스포츠과학부(축구, 운동과학)",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 73,
+     "ratio": 5.21
+    },
+    {
+     "type": "실기/실적(실기일반)",
+     "college": "문화산업대학",
+     "unit": "태권도학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 42,
+     "ratio": 2.33
+    },
+    {
+     "type": "실기/실적(실기일반)",
+     "college": "문화산업대학",
+     "unit": "사진영상미디어학과 [문화예술교육사]",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 12,
+     "ratio": 3.0
+    },
+    {
+     "type": "실기/실적(실기일반)",
+     "college": "문화산업대학",
+     "unit": "문예창작과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 52,
+     "ratio": 6.5
+    },
+    {
+     "type": "학생부교과(수급자ㆍ차상위)[정원외]",
+     "college": "보건복지대학",
+     "unit": "간호학과 [간호교육인증]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 100,
+     "ratio": 6.67
+    },
+    {
+     "type": "학생부교과(수급자ㆍ차상위)[정원외]",
+     "college": "보건복지대학",
+     "unit": "작업치료학과 [WFOT교육인증]",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 8,
+     "ratio": 2.67
+    },
+    {
+     "type": "학생부교과(수급자ㆍ차상위)[정원외]",
+     "college": "보건복지대학",
+     "unit": "보건행정학과 [보건의료정보관리교육인증]",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 8,
+     "ratio": 4.0
+    },
+    {
+     "type": "학생부교과(수급자ㆍ차상위)[정원외]",
+     "college": "인문사회과학대학",
+     "unit": "유아교육과 [사범계열]",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 12,
+     "ratio": 2.4
+    },
+    {
+     "type": "학생부교과(수급자ㆍ차상위)[정원외]",
+     "college": "공과대학",
+     "unit": "건축학과(5년제) [건축학교육전문학위인증]",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 8,
+     "ratio": 2.67
+    },
+    {
+     "type": "학생부교과(수급자ㆍ차상위)[정원외]",
+     "college": "보건복지대학",
+     "unit": "사회복지학부(사회복지학, 가족복지학, 노인ㆍ장애인복지학) (+27개 학과 광역)",
+     "quota": 44,
+     "quota_text": "44",
+     "applicants": 214,
+     "ratio": 4.86,
+     "subunits": [
+      "식품영양학과",
+      "응급구조학과 [국제응급구조사협회 전문교육기관 지정]",
+      "반려동물보건산업학과",
+      "스포츠과학부(축구, 운동과학)",
+      "태권도학과",
+      "시각영상디자인학과 [문화예술교육사]",
+      "인테리어디자인학과",
+      "패션주얼리디자인학과",
+      "뷰티미용학과 [교직]",
+      "사진영상미디어학과 [문화예술교육사]",
+      "문예창작과",
+      "항공서비스학과",
+      "호텔조리제과제빵학과",
+      "교육상담학과 [전일제]",
+      "심리학과",
+      "경찰행정학과",
+      "소방행정학과",
+      "문헌정보학과 [교직]",
+      "경영학과 [전일제]",
+      "회계세무학과 [전일제]",
+      "무역유통학과 [전일제]",
+      "건축공학과",
+      "컴퓨터공학과",
+      "전기공학과",
+      "토목공학과 [전일제]",
+      "기계자동차공학과",
+      "창의융합학부 [군장병/재직자 과정]"
+     ]
+    },
+    {
+     "type": "학생부교과(성인학습자)",
+     "college": "AI앙트십대학",
+     "unit": "글로컬미래설계학부 [성인학습자 과정]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 30,
+     "ratio": 2.0
+    },
+    {
+     "type": "학생부교과(성인학습자)[정원외]",
+     "college": "AI앙트십대학",
+     "unit": "글로컬미래설계학부 [성인학습자 과정]",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 48,
+     "ratio": null
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://ratio.uwayapply.com/Sl5KOi9yVzhOckpmJSY6Jko3ZlRm"
+  },
+  "honam": {
+   "ok": true,
+   "quota": 1575,
+   "applicants": 6755,
+   "ratio": 4.29,
+   "ratio_shown": 4.29,
+   "page_ts": null,
+   "types": [
+    {
+     "group": null,
+     "name": "학생부교과(일반학생A전형)_면접중심",
+     "quota": 512,
+     "quota_text": "512",
+     "applicants": 1858,
+     "ratio": 3.63
+    },
+    {
+     "group": null,
+     "name": "학생부교과(일반학생B전형)_교과중심",
+     "quota": 210,
+     "quota_text": "210",
+     "applicants": 1066,
+     "ratio": 5.08
+    },
+    {
+     "group": null,
+     "name": "학생부교과(일반고전형)_교과중심",
+     "quota": 574,
+     "quota_text": "574",
+     "applicants": 2529,
+     "ratio": 4.41
+    },
+    {
+     "group": null,
+     "name": "학생부교과(지역인재전형)_교과중심",
+     "quota": 197,
+     "quota_text": "197",
+     "applicants": 983,
+     "ratio": 4.99
+    },
+    {
+     "group": null,
+     "name": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "quota": 82,
+     "quota_text": "82",
+     "applicants": 319,
+     "ratio": 3.89
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "보건의료대학",
+     "unit": "간호학과 [교직]",
+     "quota": 78,
+     "quota_text": "78",
+     "applicants": 512,
+     "ratio": 6.56
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "보건의료대학",
+     "unit": "물리치료학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 171,
+     "ratio": 9.5
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "보건의료대학",
+     "unit": "작업치료학과",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 70,
+     "ratio": 3.18
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "보건의료대학",
+     "unit": "임상병리학과",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 83,
+     "ratio": 5.93
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "사회혁신대학",
+     "unit": "사회복지·상담심리학부 (복지/상담) / 사회복지학전공 [전일제]",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 49,
+     "ratio": 2.45
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "사회혁신대학",
+     "unit": "공공안전행정학부 (경찰/소방/공공행정) / 경찰행정학전공 [전일제]",
+     "quota": 35,
+     "quota_text": "35",
+     "applicants": 67,
+     "ratio": 1.91
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "사회혁신대학",
+     "unit": "서비스·경영학부 (경영/관광/호텔/항공) / 경영학전공 [전일제]",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 93,
+     "ratio": 2.33
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "사회혁신대학",
+     "unit": "K푸드-조리·영양학부 (외식조리/식품영양) / 외식조리학전공 [교직] [전일제]",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 112,
+     "ratio": 2.8
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "AI융합대학",
+     "unit": "건설시스템공학부 (건축/토목) / 건축학전공(4년/5년제) [전일제]",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 47,
+     "ratio": 2.35
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "AI융합대학",
+     "unit": "AI융합학부 (전기·전자/컴퓨터/자동차/로봇) / 전기공학전공 [전일제]",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 65,
+     "ratio": 1.63
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "스포츠과학부 (축구/태권도/ 스포츠레저) / 스포츠레저·지도전공 [전일제]",
+     "quota": 80,
+     "quota_text": "80",
+     "applicants": 208,
+     "ratio": 2.6
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "K뷰티·패션디자인학부 (뷰티미용/패션) / 패션디자인학전공 [전일제]",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 171,
+     "ratio": 6.84
+    },
+    {
+     "type": "학생부교과(일반학생A전형)_면접중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "K컬처·미디어콘텐츠학부 (공연/미디어/만화/디자인/게임) / 연기연출·공연제작전공 [전일제]",
+     "quota": 80,
+     "quota_text": "80",
+     "applicants": 210,
+     "ratio": 2.63
+    },
+    {
+     "type": "학생부교과(일반학생B전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "치위생학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 191,
+     "ratio": 9.55
+    },
+    {
+     "type": "학생부교과(일반학생B전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "치기공학과",
+     "quota": 13,
+     "quota_text": "13",
+     "applicants": 50,
+     "ratio": 3.85
+    },
+    {
+     "type": "학생부교과(일반학생B전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "응급구조학과",
+     "quota": 32,
+     "quota_text": "32",
+     "applicants": 290,
+     "ratio": 9.06
+    },
+    {
+     "type": "학생부교과(일반학생B전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "반려동물보건산업학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 132,
+     "ratio": 11.0
+    },
+    {
+     "type": "학생부교과(일반학생B전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "유아교육학과 [교직]",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 85,
+     "ratio": 4.47
+    },
+    {
+     "type": "학생부교과(일반학생B전형)_교과중심",
+     "college": "",
+     "unit": "자유전공학부",
+     "quota": 114,
+     "quota_text": "114",
+     "applicants": 318,
+     "ratio": 2.79
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "간호학과 [교직]",
+     "quota": 78,
+     "quota_text": "78",
+     "applicants": 441,
+     "ratio": 5.65
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "물리치료학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 95,
+     "ratio": 5.94
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "작업치료학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 95,
+     "ratio": 5.28
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "치위생학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 137,
+     "ratio": 6.85
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "치기공학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 60,
+     "ratio": 4.0
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "임상병리학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 130,
+     "ratio": 8.13
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "응급구조학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 94,
+     "ratio": 5.22
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "반려동물보건산업학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 94,
+     "ratio": 6.27
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "유아교육학과 [교직]",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 44,
+     "ratio": 2.59
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "사회복지·상담심리학부 (복지/상담) / 사회복지학전공 [전일제]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 142,
+     "ratio": 4.73
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "공공안전행정학부 (경찰/소방/공공행정) / 경찰행정학전공 [전일제]",
+     "quota": 47,
+     "quota_text": "47",
+     "applicants": 149,
+     "ratio": 3.17
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "서비스·경영학부 (경영/관광/호텔/항공) / 경영학전공 [전일제]",
+     "quota": 44,
+     "quota_text": "44",
+     "applicants": 114,
+     "ratio": 2.59
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "K푸드-조리·영양학부 (외식조리/식품영양) / 외식조리학전공 [교직] [전일제]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 133,
+     "ratio": 4.43
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "AI융합대학",
+     "unit": "건설시스템공학부 (건축/토목) / 건축학전공(4년/5년제) [전일제]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 65,
+     "ratio": 2.17
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "AI융합대학",
+     "unit": "AI융합학부 (전기·전자/컴퓨터/자동차/로봇) / 전기공학전공 [전일제]",
+     "quota": 50,
+     "quota_text": "50",
+     "applicants": 181,
+     "ratio": 3.62
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "스포츠과학부 (축구/태권도/ 스포츠레저) / 스포츠레저·지도전공 [전일제]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 118,
+     "ratio": 3.93
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "K뷰티·패션디자인학부 (뷰티미용/패션) / 패션디자인학전공 [전일제]",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 203,
+     "ratio": 5.08
+    },
+    {
+     "type": "학생부교과(일반고전형)_교과중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "K컬처·미디어콘텐츠학부 (공연/미디어/만화/디자인/게임) / 연기연출·공연제작전공 [전일제]",
+     "quota": 60,
+     "quota_text": "60",
+     "applicants": 234,
+     "ratio": 3.9
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "간호학과 [교직]",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 130,
+     "ratio": 5.2
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "물리치료학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 70,
+     "ratio": 17.5
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "작업치료학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 28,
+     "ratio": 5.6
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "치위생학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 24,
+     "ratio": 6.0
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "치기공학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 7,
+     "ratio": 3.5
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "임상병리학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 30,
+     "ratio": 10.0
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "응급구조학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 12,
+     "ratio": 6.0
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "보건의료대학",
+     "unit": "반려동물보건산업학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 15,
+     "ratio": 5.0
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "유아교육학과 [교직]",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 17,
+     "ratio": 4.25
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "사회복지·상담심리학부 (복지/상담) / 사회복지학전공 [전일제]",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 76,
+     "ratio": 6.33
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "공공안전행정학부 (경찰/소방/공공행정) / 경찰행정학전공 [전일제]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 61,
+     "ratio": 4.07
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "서비스·경영학부 (경영/관광/호텔/항공) / 경영학전공 [전일제]",
+     "quota": 28,
+     "quota_text": "28",
+     "applicants": 68,
+     "ratio": 2.43
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "사회혁신대학",
+     "unit": "K푸드-조리·영양학부 (외식조리/식품영양) / 외식조리학전공 [교직] [전일제]",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 63,
+     "ratio": 6.3
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "AI융합대학",
+     "unit": "건설시스템공학부 (건축/토목) / 건축학전공(4년/5년제) [전일제]",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 33,
+     "ratio": 3.3
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "AI융합대학",
+     "unit": "AI융합학부 (전기·전자/컴퓨터/자동차/로봇) / 전기공학전공 [전일제]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 108,
+     "ratio": 3.6
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "스포츠과학부 (축구/태권도/ 스포츠레저) / 스포츠레저·지도전공 [전일제]",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 37,
+     "ratio": 3.7
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "K뷰티·패션디자인학부 (뷰티미용/패션) / 패션디자인학전공 [전일제]",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 89,
+     "ratio": 8.9
+    },
+    {
+     "type": "학생부교과(지역인재전형)_교과중심",
+     "college": "창의문화 스포츠대학",
+     "unit": "K컬처·미디어콘텐츠학부 (공연/미디어/만화/디자인/게임) / 연기연출·공연제작전공 [전일제]",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 115,
+     "ratio": 5.75
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "간호학과 [교직]",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 71,
+     "ratio": 7.1
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "물리치료학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 21,
+     "ratio": 5.25
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "작업치료학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 8,
+     "ratio": 4.0
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "치위생학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 19,
+     "ratio": 9.5
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "임상병리학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 28,
+     "ratio": 7.0
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "응급구조학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 20,
+     "ratio": 5.0
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "반려동물보건산업학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 10,
+     "ratio": 3.33
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "사회혁신대학 / 사회복지학전공 [전일제]",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 55,
+     "ratio": 2.39
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "AI융합대학 / 건축학전공(4년/5년제) [전일제]",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 24,
+     "ratio": 3.43
+    },
+    {
+     "type": "학생부교과(기초생활수급자·차상위계층·한부모가족지원대상자전형)(정원외)_교과중심",
+     "college": null,
+     "unit": "창의문화스포츠대학 / 스포츠레저·지도전공 [전일제]",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 63,
+     "ratio": 2.74
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11690691.html"
+  },
+  "dongshin": {
+   "ok": true,
+   "quota": 1431,
+   "applicants": 6002,
+   "ratio": 4.19,
+   "ratio_shown": 4.19,
+   "page_ts": null,
+   "types": [
+    {
+     "group": null,
+     "name": "학생부교과(일반전형)",
+     "quota": 753,
+     "quota_text": "753",
+     "applicants": 3685,
+     "ratio": 4.89
+    },
+    {
+     "group": null,
+     "name": "학생부교과(면접전형)",
+     "quota": 206,
+     "quota_text": "206",
+     "applicants": 604,
+     "ratio": 2.93
+    },
+    {
+     "group": null,
+     "name": "학생부교과(자율인재전형)",
+     "quota": 84,
+     "quota_text": "84",
+     "applicants": 197,
+     "ratio": 2.35
+    },
+    {
+     "group": null,
+     "name": "학생부교과(지역학생1전형)",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 146,
+     "ratio": 9.13
+    },
+    {
+     "group": null,
+     "name": "학생부교과(지역학생2전형)",
+     "quota": 117,
+     "quota_text": "117",
+     "applicants": 644,
+     "ratio": 5.5
+    },
+    {
+     "group": null,
+     "name": "학생부교과(지역학생 기회균형전형)",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 23,
+     "ratio": 11.5
+    },
+    {
+     "group": null,
+     "name": "실기/실적(실기전형)",
+     "quota": 65,
+     "quota_text": "65",
+     "applicants": 200,
+     "ratio": 3.08
+    },
+    {
+     "group": null,
+     "name": "실기/실적(특기자전형)",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 13,
+     "ratio": 0.72
+    },
+    {
+     "group": null,
+     "name": "농어촌학생전형(정원외)",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 28,
+     "ratio": 14.0
+    },
+    {
+     "group": null,
+     "name": "기초생활수급자 및 차상위계층전형(정원외)",
+     "quota": 63,
+     "quota_text": "63",
+     "applicants": 253,
+     "ratio": 4.02
+    },
+    {
+     "group": null,
+     "name": "특성화고교졸업자전형(정원외)",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 26,
+     "ratio": 1.73
+    },
+    {
+     "group": null,
+     "name": "학생부교과(성인학습자전형)",
+     "quota": 90,
+     "quota_text": "90",
+     "applicants": 102,
+     "ratio": 1.13
+    },
+    {
+     "group": null,
+     "name": "성인학습자전형(정원외)",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 81,
+     "ratio": null
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "에너지공과대학",
+     "unit": "건축학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 56,
+     "ratio": 3.11
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "에너지공과대학",
+     "unit": "산림조경학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 35,
+     "ratio": 2.92
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "에너지공과대학",
+     "unit": "토목환경공학과",
+     "quota": 27,
+     "quota_text": "27",
+     "applicants": 72,
+     "ratio": 2.67
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "에너지공과대학",
+     "unit": "AI보안학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 46,
+     "ratio": 2.56
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "에너지공과대학",
+     "unit": "AI미디어콘텐츠학과",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 71,
+     "ratio": 5.07
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "에너지공과대학",
+     "unit": "전기공학과",
+     "quota": 24,
+     "quota_text": "24",
+     "applicants": 153,
+     "ratio": 6.38
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "에너지공과대학",
+     "unit": "미래에너지기술학부(이차전지전공, 신재생에너지전공)",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 25,
+     "ratio": 3.57
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "한의과대학",
+     "unit": "한의예과 [교육평가원인증]",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 180,
+     "ratio": 22.5
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "한의과대학",
+     "unit": "간호학과 [교육평가원인증], [교직]",
+     "quota": 120,
+     "quota_text": "120",
+     "applicants": 754,
+     "ratio": 6.28
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "한의과대학",
+     "unit": "응급구조학과 [대한심폐소생협회교육기관]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 168,
+     "ratio": 5.6
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "물리치료학과",
+     "quota": 60,
+     "quota_text": "60",
+     "applicants": 335,
+     "ratio": 5.58
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "방사선학과",
+     "quota": 45,
+     "quota_text": "45",
+     "applicants": 467,
+     "ratio": 10.38
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "작업치료학과",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 106,
+     "ratio": 6.24
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "보건행정학과 [교육평가원인증]",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 58,
+     "ratio": 2.32
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "안경광학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 34,
+     "ratio": 2.83
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "언어치료학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 32,
+     "ratio": 1.78
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "식품영양학과 [교직]",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 86,
+     "ratio": 4.78
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "스포츠의학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 72,
+     "ratio": 4.5
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "반려동물학과",
+     "quota": 27,
+     "quota_text": "27",
+     "applicants": 135,
+     "ratio": 5.0
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "뷰티미용학과 [교직]",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 86,
+     "ratio": 14.33
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "사회복지학과",
+     "quota": 13,
+     "quota_text": "13",
+     "applicants": 109,
+     "ratio": 8.38
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "보건복지대학",
+     "unit": "상담심리학과 [교직]",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 49,
+     "ratio": 2.23
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "유아교육학과 [사범계열]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 64,
+     "ratio": 2.13
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "경찰행정학과",
+     "quota": 24,
+     "quota_text": "24",
+     "applicants": 125,
+     "ratio": 5.21
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "소방안전학과",
+     "quota": 24,
+     "quota_text": "24",
+     "applicants": 98,
+     "ratio": 4.08
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "군사학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 45,
+     "ratio": 11.25
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "도시계획학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 26,
+     "ratio": 1.63
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "호텔관광경영학과",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 28,
+     "ratio": 1.65
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "생활체육학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 62,
+     "ratio": 3.88
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "글로컬자율전공대학",
+     "unit": "자유전공학부",
+     "quota": 51,
+     "quota_text": "51",
+     "applicants": 95,
+     "ratio": 1.86
+    },
+    {
+     "type": "학생부교과(일반전형)",
+     "college": "글로컬자율전공대학",
+     "unit": "국제한국어학과",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 13,
+     "ratio": 0.93
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "에너지공과대학",
+     "unit": "건축학과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 26,
+     "ratio": 2.89
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "에너지공과대학",
+     "unit": "산림조경학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 14,
+     "ratio": 3.5
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "에너지공과대학",
+     "unit": "AI보안학과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 22,
+     "ratio": 2.75
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "에너지공과대학",
+     "unit": "전기공학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 26,
+     "ratio": 2.17
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "방사선학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 149,
+     "ratio": 9.93
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "작업치료학과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 20,
+     "ratio": 2.5
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "안경광학과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 9,
+     "ratio": 1.13
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "언어치료학과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 7,
+     "ratio": 1.0
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "식품영양학과 [교직]",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 29,
+     "ratio": 3.22
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "스포츠의학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 19,
+     "ratio": 1.58
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "뷰티미용학과 [교직]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 93,
+     "ratio": 3.1
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "사회복지학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 21,
+     "ratio": 1.75
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "보건복지대학",
+     "unit": "상담심리학과 [교직]",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 22,
+     "ratio": 1.83
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "군사학과",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 90,
+     "ratio": 3.6
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "호텔관광경영학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 11,
+     "ratio": 1.1
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "생활체육학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 24,
+     "ratio": 2.4
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "뮤지컬·실용음악학과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 14,
+     "ratio": 1.56
+    },
+    {
+     "type": "학생부교과(면접전형)",
+     "college": "글로컬자율전공대학",
+     "unit": "국제한국어학과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 8,
+     "ratio": 1.33
+    },
+    {
+     "type": "학생부교과(자율인재전형)",
+     "college": "에너지공과대학",
+     "unit": "건축학과",
+     "quota": 27,
+     "quota_text": "27",
+     "applicants": 82,
+     "ratio": 3.04
+    },
+    {
+     "type": "학생부교과(자율인재전형)",
+     "college": "보건복지대학",
+     "unit": "안경광학과",
+     "quota": 26,
+     "quota_text": "26",
+     "applicants": 61,
+     "ratio": 2.35
+    },
+    {
+     "type": "학생부교과(자율인재전형)",
+     "college": "사회문화대학(인문사회)",
+     "unit": "경찰행정학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 41,
+     "ratio": 2.05
+    },
+    {
+     "type": "학생부교과(자율인재전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "생활체육학과",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 13,
+     "ratio": 1.18
+    },
+    {
+     "type": "학생부교과(지역학생1전형)",
+     "college": "한의과대학",
+     "unit": "한의예과 [교육평가원인증]",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 146,
+     "ratio": 9.13
+    },
+    {
+     "type": "학생부교과(지역학생2전형)",
+     "college": "에너지공과대학",
+     "unit": "미래에너지기술학부(이차전지전공, 신재생에너지전공)",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 41,
+     "ratio": 2.05
+    },
+    {
+     "type": "학생부교과(지역학생2전형)",
+     "college": "한의과대학",
+     "unit": "한의예과 [교육평가원인증]",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 85,
+     "ratio": 14.17
+    },
+    {
+     "type": "학생부교과(지역학생2전형)",
+     "college": "한의과대학",
+     "unit": "간호학과 [교육평가원인증], [교직]",
+     "quota": 61,
+     "quota_text": "61",
+     "applicants": 386,
+     "ratio": 6.33
+    },
+    {
+     "type": "학생부교과(지역학생2전형)",
+     "college": "보건복지대학",
+     "unit": "물리치료학과",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 132,
+     "ratio": 4.4
+    },
+    {
+     "type": "학생부교과(지역학생 기회균형전형)",
+     "college": "한의과대학",
+     "unit": "한의예과 [교육평가원인증]",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 23,
+     "ratio": 11.5
+    },
+    {
+     "type": "실기/실적(실기전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "태권도학과",
+     "quota": 21,
+     "quota_text": "21",
+     "applicants": 25,
+     "ratio": 1.19
+    },
+    {
+     "type": "실기/실적(실기전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "뮤지컬·실용음악학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 23,
+     "ratio": 2.3
+    },
+    {
+     "type": "실기/실적(실기전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "공연예술무용학과",
+     "quota": 34,
+     "quota_text": "34",
+     "applicants": 152,
+     "ratio": 4.47
+    },
+    {
+     "type": "실기/실적(특기자전형)",
+     "college": "보건복지대학",
+     "unit": "스포츠의학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 4,
+     "ratio": 1.0
+    },
+    {
+     "type": "실기/실적(특기자전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "생활체육학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 4,
+     "ratio": 0.4
+    },
+    {
+     "type": "실기/실적(특기자전형)",
+     "college": "사회문화대학(예체능)",
+     "unit": "태권도학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 5,
+     "ratio": 1.25
+    },
+    {
+     "type": "농어촌학생전형(정원외)",
+     "college": "한의과대학",
+     "unit": "한의예과 [교육평가원인증]",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 28,
+     "ratio": 14.0
+    },
+    {
+     "type": "기초생활수급자 및 차상위계층전형(정원외)",
+     "college": "한의과대학",
+     "unit": "한의예과 [교육평가원인증]",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 54,
+     "ratio": 27.0
+    },
+    {
+     "type": "기초생활수급자 및 차상위계층전형(정원외)",
+     "college": "한의과대학",
+     "unit": "간호학과 [교육평가원인증], [교직]",
+     "quota": 35,
+     "quota_text": "35",
+     "applicants": 99,
+     "ratio": 2.83
+    },
+    {
+     "type": "기초생활수급자 및 차상위계층전형(정원외)",
+     "college": "보건복지대학",
+     "unit": "물리치료학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 30,
+     "ratio": 3.0
+    },
+    {
+     "type": "기초생활수급자 및 차상위계층전형(정원외)",
+     "college": "보건복지대학",
+     "unit": "반려동물학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 8,
+     "ratio": 4.0
+    },
+    {
+     "type": "기초생활수급자 및 차상위계층전형(정원외)",
+     "college": "에너지공과대학",
+     "unit": "건축학과 (+27개 학과 광역)",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 62,
+     "ratio": 4.43,
+     "subunits": [
+      "산림조경학과",
+      "토목환경공학과",
+      "AI보안학과",
+      "AI미디어콘텐츠학과",
+      "전기공학과",
+      "미래에너지기술학부(이차전지전공, 신재생에너지전공)",
+      "응급구조학과 [대한심폐소생협회교육기관]",
+      "방사선학과",
+      "작업치료학과",
+      "보건행정학과 [교육평가원인증]",
+      "안경광학과",
+      "언어치료학과",
+      "식품영양학과 [교직]",
+      "스포츠의학과",
+      "뷰티미용학과 [교직]",
+      "사회복지학과",
+      "상담심리학과 [교직]",
+      "유아교육학과 [사범계열]",
+      "경찰행정학과",
+      "소방안전학과",
+      "군사학과",
+      "도시계획학과",
+      "호텔관광경영학과",
+      "생활체육학과",
+      "태권도학과",
+      "뮤지컬·실용음악학과",
+      "공연예술무용학과"
+     ]
+    },
+    {
+     "type": "특성화고교졸업자전형(정원외)",
+     "college": "에너지공과대학",
+     "unit": "건축학과 (+6개 학과 광역)",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 21,
+     "ratio": 2.1,
+     "subunits": [
+      "산림조경학과",
+      "토목환경공학과",
+      "AI보안학과",
+      "AI미디어콘텐츠학과",
+      "전기공학과",
+      "미래에너지기술학부(이차전지전공, 신재생에너지전공)"
+     ]
+    },
+    {
+     "type": "특성화고교졸업자전형(정원외)",
+     "college": "보건복지대학",
+     "unit": "반려동물학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 5,
+     "ratio": 1.0
+    },
+    {
+     "type": "학생부교과(성인학습자전형)",
+     "college": "미래라이프대학",
+     "unit": "에너지리사이클링학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 10,
+     "ratio": 1.0
+    },
+    {
+     "type": "학생부교과(성인학습자전형)",
+     "college": "미래라이프대학",
+     "unit": "사회복지상담학과",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 28,
+     "ratio": 1.12
+    },
+    {
+     "type": "학생부교과(성인학습자전형)",
+     "college": "미래라이프대학",
+     "unit": "K-남도문화학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 19,
+     "ratio": 1.27
+    },
+    {
+     "type": "학생부교과(성인학습자전형)",
+     "college": "미래라이프대학",
+     "unit": "한국어교원학과",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 31,
+     "ratio": 1.03
+    },
+    {
+     "type": "학생부교과(성인학습자전형)",
+     "college": "미래라이프대학",
+     "unit": "실용음악학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 14,
+     "ratio": 1.4
+    },
+    {
+     "type": "성인학습자전형(정원외)",
+     "college": "미래라이프대학",
+     "unit": "에너지리사이클링학과",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 3,
+     "ratio": null
+    },
+    {
+     "type": "성인학습자전형(정원외)",
+     "college": "미래라이프대학",
+     "unit": "사회복지상담학과",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 31,
+     "ratio": null
+    },
+    {
+     "type": "성인학습자전형(정원외)",
+     "college": "미래라이프대학",
+     "unit": "K-남도문화학과",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 18,
+     "ratio": null
+    },
+    {
+     "type": "성인학습자전형(정원외)",
+     "college": "미래라이프대학",
+     "unit": "한국어교원학과",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 6,
+     "ratio": null
+    },
+    {
+     "type": "성인학습자전형(정원외)",
+     "college": "미래라이프대학",
+     "unit": "실용음악학과",
+     "quota": null,
+     "quota_text": "제한없음",
+     "applicants": 23,
+     "ratio": null
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://ratio.uwayapply.com/Sl5KOlclfCZyV2FWSmYlJjomSjdmVGY="
+  },
+  "mokpo": {
+   "ok": true,
+   "quota": 1782,
+   "applicants": 9945,
+   "ratio": 5.58,
+   "ratio_shown": 5.58,
+   "page_ts": null,
+   "types": [
+    {
+     "group": "학생부교과전형",
+     "name": "교과일반",
+     "quota": 887,
+     "quota_text": "887",
+     "applicants": 5222,
+     "ratio": 5.89
+    },
+    {
+     "group": "학생부교과전형",
+     "name": "지역인재(교과)",
+     "quota": 237,
+     "quota_text": "237",
+     "applicants": 1789,
+     "ratio": 7.55
+    },
+    {
+     "group": "학생부교과전형",
+     "name": "지역인재(기초-교과)",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 10,
+     "ratio": 5.0
+    },
+    {
+     "group": "학생부교과전형",
+     "name": "기회균형",
+     "quota": 57,
+     "quota_text": "57",
+     "applicants": 256,
+     "ratio": 4.49
+    },
+    {
+     "group": "학생부교과전형",
+     "name": "기초및차상위계층자",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 57,
+     "ratio": 14.25
+    },
+    {
+     "group": "학생부교과전형",
+     "name": "농어촌학생",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 33,
+     "ratio": 11.0
+    },
+    {
+     "group": "학생부종합전형",
+     "name": "종합일반",
+     "quota": 340,
+     "quota_text": "340",
+     "applicants": 1990,
+     "ratio": 5.85
+    },
+    {
+     "group": "학생부종합전형",
+     "name": "지역인재(종합)",
+     "quota": 38,
+     "quota_text": "38",
+     "applicants": 359,
+     "ratio": 9.45
+    },
+    {
+     "group": "학생부종합전형",
+     "name": "미래인재",
+     "quota": 79,
+     "quota_text": "79",
+     "applicants": 47,
+     "ratio": 0.59
+    },
+    {
+     "group": "학생부종합전형",
+     "name": "장애인",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 14,
+     "ratio": 2.33
+    },
+    {
+     "group": "실기/실적위주전형",
+     "name": "특기자",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 49,
+     "ratio": 1.96
+    },
+    {
+     "group": "기타전형",
+     "name": "성인학습자",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 61,
+     "ratio": 1.53
+    },
+    {
+     "group": "기타전형",
+     "name": "특성화고졸재직자",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 1,
+     "ratio": 0.17
+    },
+    {
+     "group": "기타전형",
+     "name": "만학도",
+     "quota": 58,
+     "quota_text": "58",
+     "applicants": 57,
+     "ratio": 0.98
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "교과일반",
+     "college": "인문대학",
+     "unit": "국어국문·문예창작학부 / 국어국문학 문예창작",
+     "quota": 24,
+     "quota_text": "24",
+     "applicants": 173,
+     "ratio": 7.21
+    },
+    {
+     "type": "교과일반",
+     "college": "인문대학",
+     "unit": "글로벌커뮤니케이션학부 / 영어영문학 동아시아문화 일어일문학",
+     "quota": 31,
+     "quota_text": "31",
+     "applicants": 121,
+     "ratio": 3.9
+    },
+    {
+     "type": "교과일반",
+     "college": "인문대학",
+     "unit": "인문콘텐츠학부 / 문화콘텐츠학 역사콘텐츠 ★ 문화유산",
+     "quota": 43,
+     "quota_text": "43",
+     "applicants": 187,
+     "ratio": 4.35
+    },
+    {
+     "type": "교과일반",
+     "college": "사회과학대학",
+     "unit": "법·경찰학부 / 법학 경찰안전법",
+     "quota": 38,
+     "quota_text": "38",
+     "applicants": 198,
+     "ratio": 5.21
+    },
+    {
+     "type": "교과일반",
+     "college": "사회과학대학",
+     "unit": "행정·언론미디어학부 / 행정학 정치언론학",
+     "quota": 28,
+     "quota_text": "28",
+     "applicants": 163,
+     "ratio": 5.82
+    },
+    {
+     "type": "교과일반",
+     "college": "사회과학대학",
+     "unit": "지적학과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 73,
+     "ratio": 8.11
+    },
+    {
+     "type": "교과일반",
+     "college": "사회과학대학",
+     "unit": "사회복지학과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 63,
+     "ratio": 9.0
+    },
+    {
+     "type": "교과일반",
+     "college": "사회과학대학",
+     "unit": "관광학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 111,
+     "ratio": 6.94
+    },
+    {
+     "type": "교과일반",
+     "college": "생명·의과학대학",
+     "unit": "식품·제약공학부 / 식품공학 제약공학",
+     "quota": 32,
+     "quota_text": "32",
+     "applicants": 157,
+     "ratio": 4.91
+    },
+    {
+     "type": "교과일반",
+     "college": "생명·의과학대학",
+     "unit": "원예산림학부 / 산림자원 원예",
+     "quota": 28,
+     "quota_text": "28",
+     "applicants": 203,
+     "ratio": 7.25
+    },
+    {
+     "type": "교과일반",
+     "college": "생명·의과학대학",
+     "unit": "수산생명의학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 103,
+     "ratio": 6.44
+    },
+    {
+     "type": "교과일반",
+     "college": "생명·의과학대학",
+     "unit": "간호학과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 95,
+     "ratio": 11.88
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "반도체공학과 ◆",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 472,
+     "ratio": 21.45
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "기계조선해양공학부 / 기계공학 조선해양공학",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 211,
+     "ratio": 7.03
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "전기공학과 ◆",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 234,
+     "ratio": 9.36
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "건축·토목·환경공학부 / 건축공학 토목공학 환경공학",
+     "quota": 55,
+     "quota_text": "55",
+     "applicants": 239,
+     "ratio": 4.35
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "도시계획및조경학부 / 조경학 도시계획및지역개발학",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 125,
+     "ratio": 4.17
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "건축학과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 66,
+     "ratio": 9.43
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "에너지화학공학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 91,
+     "ratio": 6.07
+    },
+    {
+     "type": "교과일반",
+     "college": "공과대학",
+     "unit": "스마트모빌리티학부 (담양) / 항공드론융합 미래자동차",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 77,
+     "ratio": 2.57
+    },
+    {
+     "type": "교과일반",
+     "college": "경영대학",
+     "unit": "경영학부 / 경영학 IT금융보험학",
+     "quota": 48,
+     "quota_text": "48",
+     "applicants": 228,
+     "ratio": 4.75
+    },
+    {
+     "type": "교과일반",
+     "college": "경영대학",
+     "unit": "경제무역학부 / 경제학 ★ 무역학 ★",
+     "quota": 32,
+     "quota_text": "32",
+     "applicants": 178,
+     "ratio": 5.56
+    },
+    {
+     "type": "교과일반",
+     "college": "생활과학예술체육대학",
+     "unit": "아동학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 76,
+     "ratio": 5.07
+    },
+    {
+     "type": "교과일반",
+     "college": "생활과학예술체육대학",
+     "unit": "식품영양학과 ★",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 135,
+     "ratio": 9.0
+    },
+    {
+     "type": "교과일반",
+     "college": "생활과학예술체육대학",
+     "unit": "패션의류학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 151,
+     "ratio": 9.44
+    },
+    {
+     "type": "교과일반",
+     "college": "생활과학예술체육대학",
+     "unit": "예술크리에이티브학부 (담양) / 뷰티미용 미디어크리에이터",
+     "quota": 21,
+     "quota_text": "21",
+     "applicants": 64,
+     "ratio": 3.05
+    },
+    {
+     "type": "교과일반",
+     "college": "생활과학예술체육대학",
+     "unit": "음악공연기획과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 48,
+     "ratio": 3.2
+    },
+    {
+     "type": "교과일반",
+     "college": "생활과학예술체육대학",
+     "unit": "아트앤디자인학부 / 뉴아트영상애니메이션 ★ 시각디자인",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 148,
+     "ratio": 6.43
+    },
+    {
+     "type": "교과일반",
+     "college": "생활과학예술체육대학",
+     "unit": "체육학과 ★",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 122,
+     "ratio": 15.25
+    },
+    {
+     "type": "교과일반",
+     "college": "사범대학",
+     "unit": "교육학과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 57,
+     "ratio": 6.33
+    },
+    {
+     "type": "교과일반",
+     "college": "사범대학",
+     "unit": "윤리교육과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 68,
+     "ratio": 7.56
+    },
+    {
+     "type": "교과일반",
+     "college": "사범대학",
+     "unit": "영어교육과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 70,
+     "ratio": 11.67
+    },
+    {
+     "type": "교과일반",
+     "college": "사범대학",
+     "unit": "수학교육과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 31,
+     "ratio": 5.17
+    },
+    {
+     "type": "교과일반",
+     "college": "사범대학",
+     "unit": "환경교육과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 59,
+     "ratio": 7.38
+    },
+    {
+     "type": "교과일반",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 48,
+     "ratio": 16.0
+    },
+    {
+     "type": "교과일반",
+     "college": "AI융합대학",
+     "unit": "AI컴퓨터·보안학과",
+     "quota": 62,
+     "quota_text": "62",
+     "applicants": 231,
+     "ratio": 3.73
+    },
+    {
+     "type": "교과일반",
+     "college": "총장직속",
+     "unit": "글로벌자율전공학부",
+     "quota": 36,
+     "quota_text": "36",
+     "applicants": 207,
+     "ratio": 5.75
+    },
+    {
+     "type": "교과일반",
+     "college": "미래챌린지대학",
+     "unit": "스마트조선해양·에너지학부 (담양) (2년제) / 조선해양AI자동화 신재생에너지전기 산업안전",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 18,
+     "ratio": 0.95
+    },
+    {
+     "type": "교과일반",
+     "college": "미래챌린지대학",
+     "unit": "토목환경과(야) (담양) (2년제)",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 18,
+     "ratio": 1.0
+    },
+    {
+     "type": "교과일반",
+     "college": "미래챌린지대학",
+     "unit": "외식조리제빵과 (담양) (2년제)",
+     "quota": 24,
+     "quota_text": "24",
+     "applicants": 103,
+     "ratio": 4.29
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "인문대학",
+     "unit": "국어국문·문예창작학부 / 국어국문학 문예창작",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 33,
+     "ratio": 8.25
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "인문대학",
+     "unit": "글로벌커뮤니케이션학부 / 영어영문학 동아시아문화 일어일문학",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 47,
+     "ratio": 5.88
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "인문대학",
+     "unit": "인문콘텐츠학부 / 문화콘텐츠학 역사콘텐츠 ★ 문화유산",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 57,
+     "ratio": 5.7
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "사회과학대학",
+     "unit": "법·경찰학부 / 법학 경찰안전법",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 29,
+     "ratio": 5.8
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "사회과학대학",
+     "unit": "행정·언론미디어학부 / 행정학 정치언론학",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 46,
+     "ratio": 6.57
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "사회과학대학",
+     "unit": "지적학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 56,
+     "ratio": 5.6
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "사회과학대학",
+     "unit": "사회복지학과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 80,
+     "ratio": 8.89
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생명·의과학대학",
+     "unit": "식품·제약공학부 / 식품공학 제약공학",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 11,
+     "ratio": 3.67
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생명·의과학대학",
+     "unit": "원예산림학부 / 산림자원 원예",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 33,
+     "ratio": 11.0
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생명·의과학대학",
+     "unit": "수산생명의학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 19,
+     "ratio": 4.75
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생명·의과학대학",
+     "unit": "간호학과",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 153,
+     "ratio": 8.5
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "공과대학",
+     "unit": "반도체공학과 ◆",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 52,
+     "ratio": 17.33
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "공과대학",
+     "unit": "기계조선해양공학부 / 기계공학 조선해양공학",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 75,
+     "ratio": 8.33
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "공과대학",
+     "unit": "전기공학과 ◆",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 157,
+     "ratio": 9.81
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "공과대학",
+     "unit": "건축·토목·환경공학부 / 건축공학 토목공학 환경공학",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 40,
+     "ratio": 10.0
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "공과대학",
+     "unit": "건축학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 27,
+     "ratio": 5.4
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "공과대학",
+     "unit": "스마트모빌리티학부 (담양) / 항공드론융합 미래자동차",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 13,
+     "ratio": 4.33
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "경영대학",
+     "unit": "경영학부 / 경영학 IT금융보험학",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 95,
+     "ratio": 6.33
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "경영대학",
+     "unit": "경제무역학부 / 경제학 ★ 무역학 ★",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 24,
+     "ratio": 8.0
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생활과학예술체육대학",
+     "unit": "식품영양학과 ★",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 55,
+     "ratio": 5.5
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생활과학예술체육대학",
+     "unit": "패션의류학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 39,
+     "ratio": 7.8
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생활과학예술체육대학",
+     "unit": "예술크리에이티브학부 (담양) / 뷰티미용 미디어크리에이터",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 8,
+     "ratio": 2.67
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생활과학예술체육대학",
+     "unit": "음악공연기획과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 13,
+     "ratio": 2.6
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생활과학예술체육대학",
+     "unit": "아트앤디자인학부 / 뉴아트영상애니메이션 ★ 시각디자인",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 46,
+     "ratio": 6.57
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "생활과학예술체육대학",
+     "unit": "체육학과 ★",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 33,
+     "ratio": 6.6
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 271,
+     "ratio": 24.64
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "AI융합대학",
+     "unit": "AI컴퓨터·보안학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 75,
+     "ratio": 3.75
+    },
+    {
+     "type": "지역인재(교과)",
+     "college": "총장직속",
+     "unit": "글로벌자율전공학부",
+     "quota": 32,
+     "quota_text": "32",
+     "applicants": 202,
+     "ratio": 6.31
+    },
+    {
+     "type": "지역인재(기초-교과)",
+     "college": "생명·의과학대학",
+     "unit": "간호학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 10,
+     "ratio": 5.0
+    },
+    {
+     "type": "기회균형",
+     "college": "인문대학",
+     "unit": "국어국문·문예창작학부 / 국어국문학 문예창작",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 9,
+     "ratio": 4.5
+    },
+    {
+     "type": "기회균형",
+     "college": "인문대학",
+     "unit": "글로벌커뮤니케이션학부 / 영어영문학 동아시아문화 일어일문학",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 8,
+     "ratio": 2.67
+    },
+    {
+     "type": "기회균형",
+     "college": "인문대학",
+     "unit": "인문콘텐츠학부 / 문화콘텐츠학 역사콘텐츠 ★ 문화유산",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 14,
+     "ratio": 3.5
+    },
+    {
+     "type": "기회균형",
+     "college": "사회과학대학",
+     "unit": "법·경찰학부 / 법학 경찰안전법",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 13,
+     "ratio": 6.5
+    },
+    {
+     "type": "기회균형",
+     "college": "사회과학대학",
+     "unit": "행정·언론미디어학부 / 행정학 정치언론학",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 11,
+     "ratio": 5.5
+    },
+    {
+     "type": "기회균형",
+     "college": "생명·의과학대학",
+     "unit": "식품·제약공학부 / 식품공학 제약공학",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 6,
+     "ratio": 3.0
+    },
+    {
+     "type": "기회균형",
+     "college": "생명·의과학대학",
+     "unit": "원예산림학부 / 산림자원 원예",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 9,
+     "ratio": 4.5
+    },
+    {
+     "type": "기회균형",
+     "college": "생명·의과학대학",
+     "unit": "간호학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 15,
+     "ratio": 5.0
+    },
+    {
+     "type": "기회균형",
+     "college": "공과대학",
+     "unit": "기계조선해양공학부 / 기계공학 조선해양공학",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 10,
+     "ratio": 3.33
+    },
+    {
+     "type": "기회균형",
+     "college": "공과대학",
+     "unit": "전기공학과 ◆",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 28,
+     "ratio": 9.33
+    },
+    {
+     "type": "기회균형",
+     "college": "공과대학",
+     "unit": "건축·토목·환경공학부 / 건축공학 토목공학 환경공학",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 21,
+     "ratio": 5.25
+    },
+    {
+     "type": "기회균형",
+     "college": "공과대학",
+     "unit": "건축학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 14,
+     "ratio": 3.5
+    },
+    {
+     "type": "기회균형",
+     "college": "공과대학",
+     "unit": "스마트모빌리티학부 (담양) / 항공드론융합 미래자동차",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 3,
+     "ratio": 1.5
+    },
+    {
+     "type": "기회균형",
+     "college": "경영대학",
+     "unit": "경영학부 / 경영학 IT금융보험학",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 13,
+     "ratio": 3.25
+    },
+    {
+     "type": "기회균형",
+     "college": "경영대학",
+     "unit": "경제무역학부 / 경제학 ★ 무역학 ★",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 6,
+     "ratio": 3.0
+    },
+    {
+     "type": "기회균형",
+     "college": "생활과학예술체육대학",
+     "unit": "예술크리에이티브학부 (담양) / 뷰티미용 미디어크리에이터",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 4,
+     "ratio": 2.0
+    },
+    {
+     "type": "기회균형",
+     "college": "생활과학예술체육대학",
+     "unit": "아트앤디자인학부 / 뉴아트영상애니메이션 ★ 시각디자인",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 7,
+     "ratio": 3.5
+    },
+    {
+     "type": "기회균형",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 43,
+     "ratio": 21.5
+    },
+    {
+     "type": "기회균형",
+     "college": "AI융합대학",
+     "unit": "AI컴퓨터·보안학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 9,
+     "ratio": 2.25
+    },
+    {
+     "type": "기회균형",
+     "college": "총장직속",
+     "unit": "글로벌자율전공학부",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 13,
+     "ratio": 2.6
+    },
+    {
+     "type": "기초및차상위계층자",
+     "college": "생명·의과학대학",
+     "unit": "간호학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 21,
+     "ratio": 10.5
+    },
+    {
+     "type": "기초및차상위계층자",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 36,
+     "ratio": 18.0
+    },
+    {
+     "type": "농어촌학생",
+     "college": "사범대학",
+     "unit": "윤리교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 5,
+     "ratio": 5.0
+    },
+    {
+     "type": "농어촌학생",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 28,
+     "ratio": 14.0
+    },
+    {
+     "type": "종합일반",
+     "college": "인문대학",
+     "unit": "국어국문·문예창작학부 / 국어국문학 문예창작",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 60,
+     "ratio": 8.57
+    },
+    {
+     "type": "종합일반",
+     "college": "인문대학",
+     "unit": "글로벌커뮤니케이션학부 / 영어영문학 동아시아문화 일어일문학",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 46,
+     "ratio": 4.18
+    },
+    {
+     "type": "종합일반",
+     "college": "인문대학",
+     "unit": "인문콘텐츠학부 / 문화콘텐츠학 역사콘텐츠 ★ 문화유산",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 73,
+     "ratio": 4.29
+    },
+    {
+     "type": "종합일반",
+     "college": "사회과학대학",
+     "unit": "법·경찰학부 / 법학 경찰안전법",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 97,
+     "ratio": 10.78
+    },
+    {
+     "type": "종합일반",
+     "college": "사회과학대학",
+     "unit": "행정·언론미디어학부 / 행정학 정치언론학",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 51,
+     "ratio": 5.67
+    },
+    {
+     "type": "종합일반",
+     "college": "사회과학대학",
+     "unit": "지적학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 37,
+     "ratio": 3.7
+    },
+    {
+     "type": "종합일반",
+     "college": "사회과학대학",
+     "unit": "사회복지학과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 98,
+     "ratio": 12.25
+    },
+    {
+     "type": "종합일반",
+     "college": "사회과학대학",
+     "unit": "관광학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 14,
+     "ratio": 3.5
+    },
+    {
+     "type": "종합일반",
+     "college": "생명·의과학대학",
+     "unit": "식품·제약공학부 / 식품공학 제약공학",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 34,
+     "ratio": 3.78
+    },
+    {
+     "type": "종합일반",
+     "college": "생명·의과학대학",
+     "unit": "원예산림학부 / 산림자원 원예",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 42,
+     "ratio": 5.25
+    },
+    {
+     "type": "종합일반",
+     "college": "생명·의과학대학",
+     "unit": "수산생명의학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 36,
+     "ratio": 9.0
+    },
+    {
+     "type": "종합일반",
+     "college": "생명·의과학대학",
+     "unit": "간호학과",
+     "quota": 28,
+     "quota_text": "28",
+     "applicants": 334,
+     "ratio": 11.93
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "반도체공학과 ◆",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 50,
+     "ratio": 7.14
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "기계조선해양공학부 / 기계공학 조선해양공학",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 69,
+     "ratio": 5.75
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "전기공학과 ◆",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 117,
+     "ratio": 8.36
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "건축·토목·환경공학부 / 건축공학 토목공학 환경공학",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 95,
+     "ratio": 5.94
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "도시계획및조경학부 / 조경학 도시계획및지역개발학",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 41,
+     "ratio": 4.1
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "건축학과",
+     "quota": 13,
+     "quota_text": "13",
+     "applicants": 96,
+     "ratio": 7.38
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "에너지화학공학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 18,
+     "ratio": 4.5
+    },
+    {
+     "type": "종합일반",
+     "college": "공과대학",
+     "unit": "스마트모빌리티학부 (담양) / 항공드론융합 미래자동차",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 19,
+     "ratio": 2.11
+    },
+    {
+     "type": "종합일반",
+     "college": "경영대학",
+     "unit": "경영학부 / 경영학 IT금융보험학",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 98,
+     "ratio": 5.44
+    },
+    {
+     "type": "종합일반",
+     "college": "경영대학",
+     "unit": "경제무역학부 / 경제학 ★ 무역학 ★",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 34,
+     "ratio": 4.25
+    },
+    {
+     "type": "종합일반",
+     "college": "생활과학예술체육대학",
+     "unit": "아동학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 13,
+     "ratio": 3.25
+    },
+    {
+     "type": "종합일반",
+     "college": "생활과학예술체육대학",
+     "unit": "식품영양학과 ★",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 38,
+     "ratio": 9.5
+    },
+    {
+     "type": "종합일반",
+     "college": "생활과학예술체육대학",
+     "unit": "패션의류학과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 28,
+     "ratio": 4.67
+    },
+    {
+     "type": "종합일반",
+     "college": "생활과학예술체육대학",
+     "unit": "예술크리에이티브학부 (담양) / 뷰티미용 미디어크리에이터",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 21,
+     "ratio": 2.63
+    },
+    {
+     "type": "종합일반",
+     "college": "생활과학예술체육대학",
+     "unit": "음악공연기획과",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 29,
+     "ratio": 2.07
+    },
+    {
+     "type": "종합일반",
+     "college": "생활과학예술체육대학",
+     "unit": "아트앤디자인학부 / 뉴아트영상애니메이션 ★ 시각디자인",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 46,
+     "ratio": 6.57
+    },
+    {
+     "type": "종합일반",
+     "college": "생활과학예술체육대학",
+     "unit": "체육학과 ★",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 77,
+     "ratio": 8.56
+    },
+    {
+     "type": "종합일반",
+     "college": "사범대학",
+     "unit": "수학교육과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 30,
+     "ratio": 7.5
+    },
+    {
+     "type": "종합일반",
+     "college": "AI융합대학",
+     "unit": "AI컴퓨터·보안학과",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 64,
+     "ratio": 2.78
+    },
+    {
+     "type": "종합일반",
+     "college": "총장직속",
+     "unit": "글로벌자율전공학부",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 80,
+     "ratio": 4.0
+    },
+    {
+     "type": "종합일반",
+     "college": "미래챌린지대학",
+     "unit": "토목환경과(야) (담양) (2년제)",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 5,
+     "ratio": 0.83
+    },
+    {
+     "type": "지역인재(종합)",
+     "college": "생명·의과학대학",
+     "unit": "간호학과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 87,
+     "ratio": 14.5
+    },
+    {
+     "type": "지역인재(종합)",
+     "college": "사범대학",
+     "unit": "교육학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 52,
+     "ratio": 10.4
+    },
+    {
+     "type": "지역인재(종합)",
+     "college": "사범대학",
+     "unit": "윤리교육과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 41,
+     "ratio": 8.2
+    },
+    {
+     "type": "지역인재(종합)",
+     "college": "사범대학",
+     "unit": "영어교육과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 62,
+     "ratio": 7.75
+    },
+    {
+     "type": "지역인재(종합)",
+     "college": "사범대학",
+     "unit": "수학교육과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 23,
+     "ratio": 5.75
+    },
+    {
+     "type": "지역인재(종합)",
+     "college": "사범대학",
+     "unit": "환경교육과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 24,
+     "ratio": 4.0
+    },
+    {
+     "type": "지역인재(종합)",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 70,
+     "ratio": 17.5
+    },
+    {
+     "type": "미래인재",
+     "college": "미래챌린지대학",
+     "unit": "스마트조선해양·에너지학부 (담양) (2년제) / 조선해양AI자동화 신재생에너지전기 산업안전",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 10,
+     "ratio": 0.25
+    },
+    {
+     "type": "미래인재",
+     "college": "미래챌린지대학",
+     "unit": "농수산식품학부 (담양) (2년제) / 식품생명 스마트농수산융합",
+     "quota": 39,
+     "quota_text": "39",
+     "applicants": 37,
+     "ratio": 0.95
+    },
+    {
+     "type": "장애인",
+     "college": "인문대학",
+     "unit": "국어국문·문예창작학부 / 국어국문학 문예창작 (+33개 학과 광역)",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 14,
+     "ratio": 2.33,
+     "subunits": [
+      "영어영문학 동아시아문화 일어일문학",
+      "문화콘텐츠학 역사콘텐츠 ★ 문화유산",
+      "법학 경찰안전법",
+      "행정학 정치언론학",
+      "지적학과",
+      "사회복지학과",
+      "관광학과",
+      "식품공학 제약공학",
+      "산림자원 원예",
+      "수산생명의학과",
+      "반도체공학과 ◆",
+      "기계공학 조선해양공학",
+      "전기공학과 ◆",
+      "건축공학 토목공학 환경공학",
+      "조경학 도시계획및지역개발학",
+      "건축학과",
+      "에너지화학공학과",
+      "항공드론융합 미래자동차",
+      "경영학 IT금융보험학",
+      "경제학 ★ 무역학 ★",
+      "아동학과",
+      "식품영양학과 ★",
+      "패션의류학과",
+      "뷰티미용 미디어크리에이터",
+      "음악공연기획과",
+      "뉴아트영상애니메이션 ★ 시각디자인",
+      "체육학과 ★",
+      "교육학과",
+      "윤리교육과",
+      "영어교육과",
+      "수학교육과",
+      "환경교육과",
+      "AI컴퓨터·보안학과"
+     ]
+    },
+    {
+     "type": "특기자",
+     "college": "생활과학예술체육대학",
+     "unit": "예술크리에이티브학부 (담양) / 뷰티미용 미디어크리에이터",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 10,
+     "ratio": 2.0
+    },
+    {
+     "type": "특기자",
+     "college": "생활과학예술체육대학",
+     "unit": "체육학과 ★",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 39,
+     "ratio": 1.95
+    },
+    {
+     "type": "성인학습자",
+     "college": "미래라이프대학",
+     "unit": "미래설계융합학부(도림/ 담양 ) / 레저스포츠지도 상담심리치료 국제차문화 금융세무부동산 스마트에너지 스마트조선시스템 다문화융합 도자공예(주) (담양)",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 61,
+     "ratio": 1.53
+    },
+    {
+     "type": "특성화고졸재직자",
+     "college": "미래라이프대학",
+     "unit": "미래설계융합학부(도림/ 담양 ) / 레저스포츠지도 상담심리치료 국제차문화 금융세무부동산 스마트에너지 스마트조선시스템 다문화융합 도자공예(주) (담양)",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 1,
+     "ratio": 0.17
+    },
+    {
+     "type": "만학도",
+     "college": "미래라이프대학",
+     "unit": "미래설계융합학부(도림/ 담양 ) / 레저스포츠지도 상담심리치료 국제차문화 금융세무부동산 스마트에너지 스마트조선시스템 다문화융합 도자공예(주) (담양)",
+     "quota": 58,
+     "quota_text": "58",
+     "applicants": 57,
+     "ratio": 0.98
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10690271.html"
+  },
+  "suncheon": {
+   "ok": true,
+   "quota": 1649,
+   "applicants": 9118,
+   "ratio": 5.53,
+   "ratio_shown": 5.53,
+   "page_ts": null,
+   "types": [
+    {
+     "group": "학생부교과",
+     "name": "지역인재전형",
+     "quota": 703,
+     "quota_text": "703",
+     "applicants": 3168,
+     "ratio": 4.51
+    },
+    {
+     "group": "학생부교과",
+     "name": "지역기회균형인재전형",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 42,
+     "ratio": 14.0
+    },
+    {
+     "group": "학생부교과",
+     "name": "교과일반전형",
+     "quota": 423,
+     "quota_text": "423",
+     "applicants": 2956,
+     "ratio": 6.99
+    },
+    {
+     "group": "학생부교과",
+     "name": "성인학습자등전형",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 24,
+     "ratio": 1.26
+    },
+    {
+     "group": "학생부교과",
+     "name": "특수교육대상자등전형",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 30,
+     "ratio": 5.0
+    },
+    {
+     "group": "학생부교과",
+     "name": "만학도전형",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 15,
+     "ratio": 0.83
+    },
+    {
+     "group": "학생부종합",
+     "name": "종합면접전형",
+     "quota": 183,
+     "quota_text": "183",
+     "applicants": 1128,
+     "ratio": 6.16
+    },
+    {
+     "group": "학생부종합",
+     "name": "종합서류전형",
+     "quota": 132,
+     "quota_text": "132",
+     "applicants": 753,
+     "ratio": 5.7
+    },
+    {
+     "group": "학생부종합",
+     "name": "사회배려대상자전형",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 66,
+     "ratio": 5.5
+    },
+    {
+     "group": "학생부종합",
+     "name": "사회다양성전형",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 52,
+     "ratio": 7.43
+    },
+    {
+     "group": "학생부종합",
+     "name": "농어촌학생전형",
+     "quota": 53,
+     "quota_text": "53",
+     "applicants": 245,
+     "ratio": 4.62
+    },
+    {
+     "group": "학생부종합",
+     "name": "특성화고교졸업자전형",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 127,
+     "ratio": 5.52
+    },
+    {
+     "group": "학생부종합",
+     "name": "기초생활등전형",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 89,
+     "ratio": 8.9
+    },
+    {
+     "group": "실기/실적",
+     "name": "실기전형",
+     "quota": 53,
+     "quota_text": "53",
+     "applicants": 414,
+     "ratio": 7.81
+    },
+    {
+     "group": "실기/실적",
+     "name": "특기자전형",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 9,
+     "ratio": 2.25
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "지역인재전형",
+     "college": "본부직속",
+     "unit": "자유전공학부(인문사회·자연)",
+     "quota": 46,
+     "quota_text": "46",
+     "applicants": 296,
+     "ratio": 6.43
+    },
+    {
+     "type": "지역인재전형",
+     "college": "본부직속",
+     "unit": "식품영양학과 ★",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 58,
+     "ratio": 3.63
+    },
+    {
+     "type": "지역인재전형",
+     "college": "본부직속",
+     "unit": "융합바이오시스템기계공학과 ★",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 80,
+     "ratio": 5.71
+    },
+    {
+     "type": "지역인재전형",
+     "college": "본부직속",
+     "unit": "간호학과",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 127,
+     "ratio": 7.94
+    },
+    {
+     "type": "지역인재전형",
+     "college": "본부직속",
+     "unit": "건축학부",
+     "quota": 13,
+     "quota_text": "13",
+     "applicants": 54,
+     "ratio": 4.15
+    },
+    {
+     "type": "지역인재전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 138,
+     "quota_text": "138",
+     "applicants": 430,
+     "ratio": 3.12
+    },
+    {
+     "type": "지역인재전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 135,
+     "quota_text": "135",
+     "applicants": 622,
+     "ratio": 4.61
+    },
+    {
+     "type": "지역인재전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "인문분야 (글로벌중국학전공 ) ( 일본어일본문화학전공 ★ ) ( 사학전공 ) ( 철학전공 )",
+     "quota": 38,
+     "quota_text": "38",
+     "applicants": 141,
+     "ratio": 3.71
+    },
+    {
+     "type": "지역인재전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 128,
+     "ratio": 8.0
+    },
+    {
+     "type": "지역인재전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 209,
+     "quota_text": "209",
+     "applicants": 797,
+     "ratio": 3.81
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "국어교육과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 49,
+     "ratio": 8.17
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "영어교육과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 41,
+     "ratio": 5.86
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "사회교육과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 55,
+     "ratio": 9.17
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "농업교육과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 11,
+     "ratio": 3.67
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "수학교육과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 37,
+     "ratio": 6.17
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "컴퓨터교육과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 35,
+     "ratio": 3.89
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "생물교육과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 24,
+     "ratio": 4.8
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "물리교육과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 9,
+     "ratio": 3.0
+    },
+    {
+     "type": "지역인재전형",
+     "college": "사범대학",
+     "unit": "화학교육과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 11,
+     "ratio": 3.67
+    },
+    {
+     "type": "지역인재전형",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 163,
+     "ratio": 11.64
+    },
+    {
+     "type": "지역기회균형인재전형",
+     "college": "본부직속",
+     "unit": "간호학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 27,
+     "ratio": 13.5
+    },
+    {
+     "type": "지역기회균형인재전형",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 15,
+     "ratio": 15.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "본부직속",
+     "unit": "자유전공학부(인문사회·자연)",
+     "quota": 29,
+     "quota_text": "29",
+     "applicants": 206,
+     "ratio": 7.1
+    },
+    {
+     "type": "교과일반전형",
+     "college": "본부직속",
+     "unit": "식품영양학과 ★",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 50,
+     "ratio": 7.14
+    },
+    {
+     "type": "교과일반전형",
+     "college": "본부직속",
+     "unit": "융합바이오시스템기계공학과 ★",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 80,
+     "ratio": 8.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "본부직속",
+     "unit": "간호학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 87,
+     "ratio": 8.7
+    },
+    {
+     "type": "교과일반전형",
+     "college": "본부직속",
+     "unit": "건축학부",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 46,
+     "ratio": 5.75
+    },
+    {
+     "type": "교과일반전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 100,
+     "quota_text": "100",
+     "applicants": 599,
+     "ratio": 5.99
+    },
+    {
+     "type": "교과일반전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 66,
+     "quota_text": "66",
+     "applicants": 394,
+     "ratio": 5.97
+    },
+    {
+     "type": "교과일반전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "인문분야 (글로벌중국학전공 ) ( 일본어일본문화학전공 ★ ) ( 사학전공 ) ( 철학전공 )",
+     "quota": 34,
+     "quota_text": "34",
+     "applicants": 373,
+     "ratio": 10.97
+    },
+    {
+     "type": "교과일반전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 161,
+     "ratio": 11.5
+    },
+    {
+     "type": "교과일반전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 98,
+     "quota_text": "98",
+     "applicants": 577,
+     "ratio": 5.89
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "국어교육과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 34,
+     "ratio": 4.86
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "영어교육과",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 74,
+     "ratio": 12.33
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "사회교육과",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 94,
+     "ratio": 8.55
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "농업교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 8,
+     "ratio": 8.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "수학교육과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 36,
+     "ratio": 12.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "컴퓨터교육과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 49,
+     "ratio": 7.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "생물교육과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 25,
+     "ratio": 5.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "물리교육과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 18,
+     "ratio": 6.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "사범대학",
+     "unit": "화학교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 6,
+     "ratio": 6.0
+    },
+    {
+     "type": "교과일반전형",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 39,
+     "ratio": 13.0
+    },
+    {
+     "type": "성인학습자등전형",
+     "college": "평생교육스쿨",
+     "unit": "미래융합학부",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 24,
+     "ratio": 1.26
+    },
+    {
+     "type": "특수교육대상자등전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 6,
+     "ratio": 3.0
+    },
+    {
+     "type": "특수교육대상자등전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 19,
+     "ratio": 9.5
+    },
+    {
+     "type": "특수교육대상자등전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 5,
+     "ratio": 2.5
+    },
+    {
+     "type": "만학도전형",
+     "college": "평생교육스쿨",
+     "unit": "미래융합학부",
+     "quota": 18,
+     "quota_text": "18",
+     "applicants": 15,
+     "ratio": 0.83
+    },
+    {
+     "type": "종합면접전형",
+     "college": "본부직속",
+     "unit": "간호학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 148,
+     "ratio": 12.33
+    },
+    {
+     "type": "종합면접전형",
+     "college": "본부직속",
+     "unit": "건축학부",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 22,
+     "ratio": 7.33
+    },
+    {
+     "type": "종합면접전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 100,
+     "ratio": 5.88
+    },
+    {
+     "type": "종합면접전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 28,
+     "quota_text": "28",
+     "applicants": 209,
+     "ratio": 7.46
+    },
+    {
+     "type": "종합면접전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "인문분야 (글로벌중국학전공 ) ( 일본어일본문화학전공 ★ ) ( 사학전공 ) ( 철학전공 )",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 43,
+     "ratio": 6.14
+    },
+    {
+     "type": "종합면접전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 50,
+     "quota_text": "50",
+     "applicants": 199,
+     "ratio": 3.98
+    },
+    {
+     "type": "종합면접전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 29,
+     "quota_text": "29",
+     "applicants": 129,
+     "ratio": 4.45
+    },
+    {
+     "type": "종합면접전형",
+     "college": "사범대학",
+     "unit": "사회교육과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 71,
+     "ratio": 23.67
+    },
+    {
+     "type": "종합면접전형",
+     "college": "사범대학",
+     "unit": "농업교육과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 49,
+     "ratio": 7.0
+    },
+    {
+     "type": "종합면접전형",
+     "college": "사범대학",
+     "unit": "수학교육과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 54,
+     "ratio": 6.0
+    },
+    {
+     "type": "종합면접전형",
+     "college": "사범대학",
+     "unit": "컴퓨터교육과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 28,
+     "ratio": 9.33
+    },
+    {
+     "type": "종합면접전형",
+     "college": "사범대학",
+     "unit": "생물교육과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 25,
+     "ratio": 6.25
+    },
+    {
+     "type": "종합면접전형",
+     "college": "사범대학",
+     "unit": "물리교육과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 10,
+     "ratio": 2.5
+    },
+    {
+     "type": "종합면접전형",
+     "college": "사범대학",
+     "unit": "화학교육과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 16,
+     "ratio": 3.2
+    },
+    {
+     "type": "종합면접전형",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 25,
+     "ratio": 12.5
+    },
+    {
+     "type": "종합서류전형",
+     "college": "본부직속",
+     "unit": "자유전공학부(인문사회·자연)",
+     "quota": 32,
+     "quota_text": "32",
+     "applicants": 129,
+     "ratio": 4.03
+    },
+    {
+     "type": "종합서류전형",
+     "college": "본부직속",
+     "unit": "식품영양학과 ★",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 44,
+     "ratio": 6.29
+    },
+    {
+     "type": "종합서류전형",
+     "college": "본부직속",
+     "unit": "융합바이오시스템기계공학과 ★",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 25,
+     "ratio": 4.17
+    },
+    {
+     "type": "종합서류전형",
+     "college": "본부직속",
+     "unit": "건축학부",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 7,
+     "ratio": 7.0
+    },
+    {
+     "type": "종합서류전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 83,
+     "ratio": 5.53
+    },
+    {
+     "type": "종합서류전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 191,
+     "ratio": 8.3
+    },
+    {
+     "type": "종합서류전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "인문분야 (글로벌중국학전공 ) ( 일본어일본문화학전공 ★ ) ( 사학전공 ) ( 철학전공 )",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 51,
+     "ratio": 8.5
+    },
+    {
+     "type": "종합서류전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 26,
+     "quota_text": "26",
+     "applicants": 104,
+     "ratio": 4.0
+    },
+    {
+     "type": "종합서류전형",
+     "college": "사범대학",
+     "unit": "국어교육과",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 43,
+     "ratio": 10.75
+    },
+    {
+     "type": "종합서류전형",
+     "college": "사범대학",
+     "unit": "영어교육과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 31,
+     "ratio": 6.2
+    },
+    {
+     "type": "종합서류전형",
+     "college": "사범대학",
+     "unit": "농업교육과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 45,
+     "ratio": 6.43
+    },
+    {
+     "type": "사회배려대상자전형",
+     "college": "본부직속",
+     "unit": "자유전공학부(인문사회·자연)",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 10,
+     "ratio": 5.0
+    },
+    {
+     "type": "사회배려대상자전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 12,
+     "ratio": 6.0
+    },
+    {
+     "type": "사회배려대상자전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 19,
+     "ratio": 9.5
+    },
+    {
+     "type": "사회배려대상자전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 17,
+     "ratio": 3.4
+    },
+    {
+     "type": "사회배려대상자전형",
+     "college": "사범대학",
+     "unit": "국어교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 8,
+     "ratio": 8.0
+    },
+    {
+     "type": "사회다양성전형",
+     "college": "본부직속",
+     "unit": "자유전공학부(인문사회·자연)",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 9,
+     "ratio": 9.0
+    },
+    {
+     "type": "사회다양성전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 10,
+     "ratio": 10.0
+    },
+    {
+     "type": "사회다양성전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 17,
+     "ratio": 8.5
+    },
+    {
+     "type": "사회다양성전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 11,
+     "ratio": 5.5
+    },
+    {
+     "type": "사회다양성전형",
+     "college": "사범대학",
+     "unit": "국어교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 5,
+     "ratio": 5.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "본부직속",
+     "unit": "융합바이오시스템기계공학과 ★",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 5,
+     "ratio": 2.5
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "본부직속",
+     "unit": "건축학부",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 15,
+     "ratio": 7.5
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 16,
+     "quota_text": "16",
+     "applicants": 50,
+     "ratio": 3.13
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 24,
+     "ratio": 3.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "인문분야 (글로벌중국학전공 ) ( 일본어일본문화학전공 ★ ) ( 사학전공 ) ( 철학전공 )",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 9,
+     "ratio": 3.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 47,
+     "ratio": 15.67
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 21,
+     "ratio": 3.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "국어교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 8,
+     "ratio": 8.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "영어교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 4,
+     "ratio": 4.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "사회교육과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 16,
+     "ratio": 8.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "농업교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 3,
+     "ratio": 3.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "수학교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 8,
+     "ratio": 8.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "생물교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 3,
+     "ratio": 3.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "물리교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 1,
+     "ratio": 1.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "사범대학",
+     "unit": "화학교육과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 4,
+     "ratio": 4.0
+    },
+    {
+     "type": "농어촌학생전형",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 27,
+     "ratio": 9.0
+    },
+    {
+     "type": "특성화고교졸업자전형",
+     "college": "본부직속",
+     "unit": "건축학부",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 5,
+     "ratio": 2.5
+    },
+    {
+     "type": "특성화고교졸업자전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 49,
+     "ratio": 5.44
+    },
+    {
+     "type": "특성화고교졸업자전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 13,
+     "ratio": 13.0
+    },
+    {
+     "type": "특성화고교졸업자전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "인문분야 (글로벌중국학전공 ) ( 일본어일본문화학전공 ★ ) ( 사학전공 ) ( 철학전공 )",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 4,
+     "ratio": 4.0
+    },
+    {
+     "type": "특성화고교졸업자전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 17,
+     "ratio": 8.5
+    },
+    {
+     "type": "특성화고교졸업자전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 39,
+     "ratio": 4.88
+    },
+    {
+     "type": "기초생활등전형",
+     "college": "본부직속",
+     "unit": "건축학부",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 3,
+     "ratio": 3.0
+    },
+    {
+     "type": "기초생활등전형",
+     "college": "그린스마트팜스쿨",
+     "unit": "생명산업과학분야 ( 농생명과학전공 ) ( 산림자원학전공 ) ( 조경학전공 ) ( 동물자원과학전공 ★ ) ( 원예학전공 ) ( 식품공학전공 ★ ) ( 농업경제학전공 ) ( 의생명과학전공 ) ( 조리과학전공 ★ ) ( 바이오한약자원학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 17,
+     "ratio": 8.5
+    },
+    {
+     "type": "기초생활등전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "사회과학분야 (경제학전공 ) ( 무역학전공 ) ( 경영학전공 ) ( 법학전공 ) ( 행정학전공 ) ( 회계학전공 ) ( 물류학전공 ) ( 사회복지학전공 )",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 17,
+     "ratio": 8.5
+    },
+    {
+     "type": "기초생활등전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "인문분야 (글로벌중국학전공 ) ( 일본어일본문화학전공 ★ ) ( 사학전공 ) ( 철학전공 )",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 4,
+     "ratio": 4.0
+    },
+    {
+     "type": "기초생활등전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 15,
+     "ratio": 15.0
+    },
+    {
+     "type": "기초생활등전형",
+     "college": "우주항공·첨단소재스쿨",
+     "unit": "공학분야 ( 토목공학전공 ) ( 환경공학전공 ) ( 기계우주항공공학전공 ) ( 첨단신소재공학전공 ) ( 화학공학전공 ) ( 전기공학전공 ) ( 전자공학전공 ) ( 인공지능공학전공 ) ( 컴퓨터공학전공 ) ( 화학전공 ) ( 에너지응용공학전공 )",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 6,
+     "ratio": 6.0
+    },
+    {
+     "type": "기초생활등전형",
+     "college": "약학대학",
+     "unit": "약학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 27,
+     "ratio": 13.5
+    },
+    {
+     "type": "실기전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 ) / 문예창작학전공",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 106,
+     "ratio": 11.78
+    },
+    {
+     "type": "실기전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 ) / 사회체육학전공",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 60,
+     "ratio": 5.45
+    },
+    {
+     "type": "실기전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 ) / 음악예술융합학전공",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 12,
+     "ratio": 1.71
+    },
+    {
+     "type": "실기전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 ) / 사진미디어학전공",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 8,
+     "ratio": 1.0
+    },
+    {
+     "type": "실기전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 ) / 영상디자인학전공",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 24,
+     "ratio": 4.0
+    },
+    {
+     "type": "실기전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 ) / 만화애니메이션학전공",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 204,
+     "ratio": 17.0
+    },
+    {
+     "type": "특기자전형",
+     "college": "애니메이션·문화콘텐츠스쿨",
+     "unit": "예체능분야 ( 문예창작학전공 ) ( 사회체육학전공 ) ( 음악예술융합학전공 ) ( 사진미디어학전공 ) ( 영상디자인학전공 ) ( 만화애니메이션학전공 ) ( 패션디자인학전공 )",
+     "quota": 4,
+     "quota_text": "4",
+     "applicants": 9,
+     "ratio": 2.25
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10990491.html"
+  },
+  "kwu": {
+   "ok": true,
+   "quota": 855,
+   "applicants": 3669,
+   "ratio": 4.29,
+   "ratio_shown": 4.29,
+   "page_ts": null,
+   "types": [
+    {
+     "group": null,
+     "name": "일반학생전형Ⅰ",
+     "quota": 177,
+     "quota_text": "177",
+     "applicants": 864,
+     "ratio": 4.88
+    },
+    {
+     "group": null,
+     "name": "일반학생전형Ⅱ",
+     "quota": 471,
+     "quota_text": "471",
+     "applicants": 2249,
+     "ratio": 4.77
+    },
+    {
+     "group": null,
+     "name": "지역인재전형",
+     "quota": 78,
+     "quota_text": "78",
+     "applicants": 302,
+     "ratio": 3.87
+    },
+    {
+     "group": null,
+     "name": "성인학습자전형",
+     "quota": 80,
+     "quota_text": "80",
+     "applicants": 101,
+     "ratio": 1.26
+    },
+    {
+     "group": null,
+     "name": "농어촌전형",
+     "quota": 14,
+     "quota_text": "14",
+     "applicants": 32,
+     "ratio": 2.29
+    },
+    {
+     "group": null,
+     "name": "기초/차상위전형",
+     "quota": 35,
+     "quota_text": "35",
+     "applicants": 121,
+     "ratio": 3.46
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "일반학생전형Ⅰ",
+     "college": null,
+     "unit": "항공서비스학과",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 185,
+     "ratio": 4.63
+    },
+    {
+     "type": "일반학생전형Ⅰ",
+     "college": null,
+     "unit": "미용과학과 [교직]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 158,
+     "ratio": 5.27
+    },
+    {
+     "type": "일반학생전형Ⅰ",
+     "college": null,
+     "unit": "스포츠재활학과",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 41,
+     "ratio": 2.41
+    },
+    {
+     "type": "일반학생전형Ⅰ",
+     "college": null,
+     "unit": "간호학과 ▲ [교직] [한국간호평가원 3주기 간호교육인증 5년]",
+     "quota": 74,
+     "quota_text": "74",
+     "applicants": 397,
+     "ratio": 5.36
+    },
+    {
+     "type": "일반학생전형Ⅰ",
+     "college": null,
+     "unit": "물리치료학과 ■ [한국물리치료교육평가원 물리치료교육 인증]",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 58,
+     "ratio": 5.8
+    },
+    {
+     "type": "일반학생전형Ⅰ",
+     "college": null,
+     "unit": "치위생학과 ◆ [한국치위생학교육평가원 치위생학교육 인증]",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 25,
+     "ratio": 4.17
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "항공서비스학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 52,
+     "ratio": 5.2
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "경찰행정학과",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 55,
+     "ratio": 2.5
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "사회복지학과",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 100,
+     "ratio": 4.55
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "상담심리학과 [교직]",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 52,
+     "ratio": 2.36
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "한국어교육학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 2,
+     "ratio": 2.0
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "미용과학과 [교직]",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 296,
+     "ratio": 7.4
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "화장품학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 46,
+     "ratio": 2.3
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "외식조리제과제빵학과",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 72,
+     "ratio": 4.8
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "공간디자인학과",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 44,
+     "ratio": 2.0
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "스포츠재활학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 28,
+     "ratio": 5.6
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "AI미디어콘텐츠학과",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 62,
+     "ratio": 2.48
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "자유전공학부",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 37,
+     "ratio": 1.85
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "유아교육과 [사범계열]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 78,
+     "ratio": 2.6
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "초등특수교육과 [사범계열]",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 45,
+     "ratio": 2.05
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "간호학과 ▲ [교직] [한국간호평가원 3주기 간호교육인증 5년]",
+     "quota": 108,
+     "quota_text": "108",
+     "applicants": 823,
+     "ratio": 7.62
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "물리치료학과 ■ [한국물리치료교육평가원 물리치료교육 인증]",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 103,
+     "ratio": 4.48
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "치위생학과 ◆ [한국치위생학교육평가원 치위생학교육 인증]",
+     "quota": 34,
+     "quota_text": "34",
+     "applicants": 222,
+     "ratio": 6.53
+    },
+    {
+     "type": "일반학생전형Ⅱ",
+     "college": null,
+     "unit": "반려동물보건학과 ● [교직] [동물보건사 양성기관 평가인증 3년]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 132,
+     "ratio": 4.4
+    },
+    {
+     "type": "지역인재전형",
+     "college": null,
+     "unit": "융합학부 / 항공서비스학과 (+9개 학과 광역)",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 116,
+     "ratio": 2.9,
+     "subunits": [
+      "경찰행정학과",
+      "사회복지학과",
+      "상담심리학과 [교직]",
+      "한국어교육학과",
+      "미용과학과 [교직]",
+      "화장품학과",
+      "외식조리제과제빵학과",
+      "공간디자인학과",
+      "스포츠재활학과"
+     ]
+    },
+    {
+     "type": "지역인재전형",
+     "college": null,
+     "unit": "자유전공학부",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 30,
+     "ratio": 3.0
+    },
+    {
+     "type": "지역인재전형",
+     "college": null,
+     "unit": "유아교육과 [사범계열]",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 25,
+     "ratio": 2.5
+    },
+    {
+     "type": "지역인재전형",
+     "college": null,
+     "unit": "간호학과 ▲ [교직] [한국간호평가원 3주기 간호교육인증 5년]",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 35,
+     "ratio": 7.0
+    },
+    {
+     "type": "지역인재전형",
+     "college": null,
+     "unit": "물리치료학과 ■ [한국물리치료교육평가원 물리치료교육 인증]",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 63,
+     "ratio": 7.88
+    },
+    {
+     "type": "지역인재전형",
+     "college": null,
+     "unit": "치위생학과 ◆ [한국치위생학교육평가원 치위생학교육 인증]",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 33,
+     "ratio": 6.6
+    },
+    {
+     "type": "성인학습자전형",
+     "college": null,
+     "unit": "미래융합학부(마음웰니스학과)",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 12,
+     "ratio": 1.2
+    },
+    {
+     "type": "성인학습자전형",
+     "college": null,
+     "unit": "미래융합학부(사회복지상담학과)",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 18,
+     "ratio": 1.2
+    },
+    {
+     "type": "성인학습자전형",
+     "college": null,
+     "unit": "미래융합학부(언어재활심리학과)",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 21,
+     "ratio": 1.4
+    },
+    {
+     "type": "성인학습자전형",
+     "college": null,
+     "unit": "미래융합학부(뷰티산업학과)",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 22,
+     "ratio": 1.1
+    },
+    {
+     "type": "성인학습자전형",
+     "college": null,
+     "unit": "미래융합학부(영양식품학과)",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 28,
+     "ratio": 1.4
+    },
+    {
+     "type": "농어촌전형",
+     "college": null,
+     "unit": "융합학부 / 항공서비스학과 (+10개 학과 광역)",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 10,
+     "ratio": 1.67,
+     "subunits": [
+      "경찰행정학과",
+      "사회복지학과",
+      "상담심리학과 [교직]",
+      "한국어교육학과",
+      "미용과학과 [교직]",
+      "화장품학과",
+      "외식조리제과제빵학과",
+      "공간디자인학과",
+      "스포츠재활학과",
+      "AI미디어콘텐츠학과"
+     ]
+    },
+    {
+     "type": "농어촌전형",
+     "college": null,
+     "unit": "간호학과 ▲ [교직] [한국간호평가원 3주기 간호교육인증 5년]",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 22,
+     "ratio": 2.75
+    },
+    {
+     "type": "기초/차상위전형",
+     "college": null,
+     "unit": "융합학부 / 항공서비스학과 (+10개 학과 광역)",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 30,
+     "ratio": 2.73,
+     "subunits": [
+      "경찰행정학과",
+      "사회복지학과",
+      "상담심리학과 [교직]",
+      "한국어교육학과",
+      "미용과학과 [교직]",
+      "화장품학과",
+      "외식조리제과제빵학과",
+      "공간디자인학과",
+      "스포츠재활학과",
+      "AI미디어콘텐츠학과"
+     ]
+    },
+    {
+     "type": "기초/차상위전형",
+     "college": null,
+     "unit": "유아교육과 [사범계열]",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 4,
+     "ratio": 4.0
+    },
+    {
+     "type": "기초/차상위전형",
+     "college": null,
+     "unit": "간호학과 ▲ [교직] [한국간호평가원 3주기 간호교육인증 5년]",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 78,
+     "ratio": 3.9
+    },
+    {
+     "type": "기초/차상위전형",
+     "college": null,
+     "unit": "물리치료학과 ■ [한국물리치료교육평가원 물리치료교육 인증]",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 9,
+     "ratio": 3.0
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://ratio.uwayapply.com/Sl5KOk45SmYlJjomSjdmVGY="
+  },
+  "nambu": {
+   "ok": true,
+   "quota": 650,
+   "applicants": 3040,
+   "ratio": 4.68,
+   "ratio_shown": 4.68,
+   "page_ts": null,
+   "types": [
+    {
+     "group": null,
+     "name": "일반학생",
+     "quota": 566,
+     "quota_text": "566",
+     "applicants": 2675,
+     "ratio": 4.73
+    },
+    {
+     "group": null,
+     "name": "지역인재",
+     "quota": 29,
+     "quota_text": "29",
+     "applicants": 196,
+     "ratio": 6.76
+    },
+    {
+     "group": null,
+     "name": "지역인재기회균형",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 2,
+     "ratio": 1.0
+    },
+    {
+     "group": null,
+     "name": "장애인등대상자",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 1,
+     "ratio": 1.0
+    },
+    {
+     "group": null,
+     "name": "성인학습자",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 6,
+     "ratio": 0.6
+    },
+    {
+     "group": null,
+     "name": "농어촌학생(정원외)",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 67,
+     "ratio": 5.58
+    },
+    {
+     "group": null,
+     "name": "기초생활수급자/차상위계층/한부모가족(정원외)",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 92,
+     "ratio": 4.84
+    },
+    {
+     "group": null,
+     "name": "장애인등대상자(정원외)",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 0,
+     "ratio": 0.0
+    },
+    {
+     "group": null,
+     "name": "성인학습자(정원외)",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 1,
+     "ratio": 0.1
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "자유전공학부",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 32,
+     "ratio": 1.28
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "경찰행정학과",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 91,
+     "ratio": 5.35
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "사회복지학과 [교직] [전일제]",
+     "quota": 17,
+     "quota_text": "17",
+     "applicants": 82,
+     "ratio": 4.82
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "한국어학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 6,
+     "ratio": 1.2
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "AI경영학과",
+     "quota": 5,
+     "quota_text": "5",
+     "applicants": 14,
+     "ratio": 2.8
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "유아교육과 [사범계열]",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 54,
+     "ratio": 2.45
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "초등특수교육과 [사범계열]",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 49,
+     "ratio": 2.23
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "향장미용학과 [교직]",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 78,
+     "ratio": 3.12
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "호텔조리학과 [교직]",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 122,
+     "ratio": 4.88
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "식품영양학과 [교직]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 31,
+     "ratio": 2.07
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "간호학과 [교직] [간호교육인증평가 인증학과]",
+     "quota": 188,
+     "quota_text": "188",
+     "applicants": 1149,
+     "ratio": 6.11
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "방사선학과",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 328,
+     "ratio": 8.2
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "물리치료학과",
+     "quota": 41,
+     "quota_text": "41",
+     "applicants": 245,
+     "ratio": 5.98
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "응급구조학과",
+     "quota": 26,
+     "quota_text": "26",
+     "applicants": 183,
+     "ratio": 7.04
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "AI기계공학부 [교직] [전일제]",
+     "quota": 13,
+     "quota_text": "13",
+     "applicants": 41,
+     "ratio": 3.15
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "AI전기공학과 [전일제]",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 39,
+     "ratio": 2.6
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "스포츠레저학과",
+     "quota": 35,
+     "quota_text": "35",
+     "applicants": 69,
+     "ratio": 1.97
+    },
+    {
+     "type": "일반학생",
+     "college": null,
+     "unit": "무도경호학과 [실기교사자격취득학과]",
+     "quota": 30,
+     "quota_text": "30",
+     "applicants": 62,
+     "ratio": 2.07
+    },
+    {
+     "type": "지역인재",
+     "college": null,
+     "unit": "간호학과 [교직] [간호교육인증평가 인증학과]",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 126,
+     "ratio": 6.3
+    },
+    {
+     "type": "지역인재",
+     "college": null,
+     "unit": "물리치료학과",
+     "quota": 9,
+     "quota_text": "9",
+     "applicants": 70,
+     "ratio": 7.78
+    },
+    {
+     "type": "지역인재기회균형",
+     "college": null,
+     "unit": "간호학과 [교직] [간호교육인증평가 인증학과]",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 2,
+     "ratio": 1.0
+    },
+    {
+     "type": "장애인등대상자",
+     "college": null,
+     "unit": "초등특수교육과 [사범계열]",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 1,
+     "ratio": 1.0
+    },
+    {
+     "type": "성인학습자",
+     "college": null,
+     "unit": "한방건강제약학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 6,
+     "ratio": 0.6
+    },
+    {
+     "type": "농어촌학생(정원외)",
+     "college": null,
+     "unit": "간호학과 [교직] [간호교육인증평가 인증학과]",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 34,
+     "ratio": 5.67
+    },
+    {
+     "type": "농어촌학생(정원외)",
+     "college": null,
+     "unit": "방사선학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 9,
+     "ratio": 9.0
+    },
+    {
+     "type": "농어촌학생(정원외)",
+     "college": null,
+     "unit": "물리치료학과",
+     "quota": 3,
+     "quota_text": "3",
+     "applicants": 22,
+     "ratio": 7.33
+    },
+    {
+     "type": "농어촌학생(정원외)",
+     "college": null,
+     "unit": "응급구조학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 2,
+     "ratio": 1.0
+    },
+    {
+     "type": "기초생활수급자/차상위계층/한부모가족(정원외)",
+     "college": null,
+     "unit": "유아교육과 [사범계열]",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 5,
+     "ratio": 2.5
+    },
+    {
+     "type": "기초생활수급자/차상위계층/한부모가족(정원외)",
+     "college": null,
+     "unit": "간호학과 [교직] [간호교육인증평가 인증학과]",
+     "quota": 6,
+     "quota_text": "6",
+     "applicants": 39,
+     "ratio": 6.5
+    },
+    {
+     "type": "기초생활수급자/차상위계층/한부모가족(정원외)",
+     "college": null,
+     "unit": "방사선학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 13,
+     "ratio": 13.0
+    },
+    {
+     "type": "기초생활수급자/차상위계층/한부모가족(정원외)",
+     "college": null,
+     "unit": "물리치료학과",
+     "quota": 7,
+     "quota_text": "7",
+     "applicants": 27,
+     "ratio": 3.86
+    },
+    {
+     "type": "기초생활수급자/차상위계층/한부모가족(정원외)",
+     "college": null,
+     "unit": "응급구조학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 6,
+     "ratio": 3.0
+    },
+    {
+     "type": "기초생활수급자/차상위계층/한부모가족(정원외)",
+     "college": null,
+     "unit": "스포츠레저학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 2,
+     "ratio": 2.0
+    },
+    {
+     "type": "장애인등대상자(정원외)",
+     "college": null,
+     "unit": "유아교육과 [사범계열]",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 0,
+     "ratio": 0.0
+    },
+    {
+     "type": "성인학습자(정원외)",
+     "college": null,
+     "unit": "한방건강제약학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 1,
+     "ratio": 0.1
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://ratio.uwayapply.com/Sl5KOkJNOFdKZiUmOiZKN2ZUZg=="
+  },
+  "songwon": {
+   "ok": true,
+   "quota": 638,
+   "applicants": 1734,
+   "ratio": 2.72,
+   "ratio_shown": 2.72,
+   "page_ts": null,
+   "types": [
+    {
+     "group": null,
+     "name": "일반전형",
+     "quota": 494,
+     "quota_text": "494",
+     "applicants": 1551,
+     "ratio": 3.14
+    },
+    {
+     "group": null,
+     "name": "만학도",
+     "quota": 89,
+     "quota_text": "89",
+     "applicants": 53,
+     "ratio": 0.6
+    },
+    {
+     "group": null,
+     "name": "특기자전형",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 48,
+     "ratio": 2.18
+    },
+    {
+     "group": null,
+     "name": "정원외-수급자 차상위 한부모",
+     "quota": 33,
+     "quota_text": "33",
+     "applicants": 82,
+     "ratio": 2.48
+    }
+   ],
+   "notes": [
+    "페이지 기준시각을 찾지 못함"
+   ],
+   "source": "auto",
+   "last_modified": null,
+   "units": [
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "철도운전시스템학과",
+     "quota": 35,
+     "quota_text": "35",
+     "applicants": 159,
+     "ratio": 4.54
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "철도운전관제시스템학과",
+     "quota": 29,
+     "quota_text": "29",
+     "applicants": 89,
+     "ratio": 3.07
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "철도차량시스템학과",
+     "quota": 22,
+     "quota_text": "22",
+     "applicants": 72,
+     "ratio": 3.27
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "철도운전경영학과",
+     "quota": 24,
+     "quota_text": "24",
+     "applicants": 61,
+     "ratio": 2.54
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "모빌리티자율전공학과",
+     "quota": 11,
+     "quota_text": "11",
+     "applicants": 11,
+     "ratio": 1.0
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "경찰행정학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 91,
+     "ratio": 4.55
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "유아교육과",
+     "quota": 40,
+     "quota_text": "40",
+     "applicants": 65,
+     "ratio": 1.63
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "국제자율학부(한국어교육과)",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 3,
+     "ratio": 3.0
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "치위생학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 110,
+     "ratio": 5.5
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "보건안전관리학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 45,
+     "ratio": 2.25
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "사회복지학과",
+     "quota": 25,
+     "quota_text": "25",
+     "applicants": 85,
+     "ratio": 3.4
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "건축공학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 47,
+     "ratio": 2.35
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "토목환경공학과(야간)",
+     "quota": 15,
+     "quota_text": "15",
+     "applicants": 26,
+     "ratio": 1.73
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "미용예술학과",
+     "quota": 23,
+     "quota_text": "23",
+     "applicants": 94,
+     "ratio": 4.09
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "스포츠지도학과",
+     "quota": 8,
+     "quota_text": "8",
+     "applicants": 59,
+     "ratio": 7.38
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "간호학과",
+     "quota": 141,
+     "quota_text": "141",
+     "applicants": 440,
+     "ratio": 3.12
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "스포츠데이터분석학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 28,
+     "ratio": 2.8
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "스포츠AI자율전공학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 25,
+     "ratio": 2.5
+    },
+    {
+     "type": "일반전형",
+     "college": null,
+     "unit": "공연예술학과",
+     "quota": 20,
+     "quota_text": "20",
+     "applicants": 41,
+     "ratio": 2.05
+    },
+    {
+     "type": "만학도",
+     "college": null,
+     "unit": "사회서비스융합학과",
+     "quota": 89,
+     "quota_text": "89",
+     "applicants": 53,
+     "ratio": 0.6
+    },
+    {
+     "type": "특기자전형",
+     "college": null,
+     "unit": "스포츠지도학과",
+     "quota": 12,
+     "quota_text": "12",
+     "applicants": 35,
+     "ratio": 2.92
+    },
+    {
+     "type": "특기자전형",
+     "college": null,
+     "unit": "스포츠데이터분석학과",
+     "quota": 10,
+     "quota_text": "10",
+     "applicants": 13,
+     "ratio": 1.3
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "철도운전시스템학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 8,
+     "ratio": 4.0
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "철도운전관제시스템학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 3,
+     "ratio": 1.5
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "간호학과",
+     "quota": 19,
+     "quota_text": "19",
+     "applicants": 56,
+     "ratio": 2.95
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "치위생학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 4,
+     "ratio": 2.0
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "보건안전관리학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 2,
+     "ratio": 1.0
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "사회복지학과",
+     "quota": 2,
+     "quota_text": "2",
+     "applicants": 3,
+     "ratio": 1.5
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "건축공학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 0,
+     "ratio": 0.0
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "스포츠지도학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 3,
+     "ratio": 3.0
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "스포츠데이터분석학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 3,
+     "ratio": 3.0
+    },
+    {
+     "type": "정원외-수급자 차상위 한부모",
+     "college": null,
+     "unit": "스포츠AI자율전공학과",
+     "quota": 1,
+     "quota_text": "1",
+     "applicants": 0,
+     "ratio": 0.0
+    }
+   ],
+   "collected_at": "2026-12-09T14:07:42+09:00",
+   "url": "https://ratio.uwayapply.com/Sl5KV2FOcldhJkpmJSY6Jko3ZlRm"
+  }
+ },
+ "collected_at": "2026-12-09T14:07:42+09:00"
+}
