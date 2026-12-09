@@ -47,7 +47,7 @@ button:disabled{opacity:.6;cursor:default}
 .tile .foot{margin-top:8px;font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between}
 .tile .foot a{color:var(--muted)}
 .tile .err{color:var(--bad);font-size:12.5px;margin:8px 0}
-.two{display:grid;grid-template-columns:1.15fr 1fr;gap:14px}
+.two{display:grid;grid-template-columns:.805fr 1.345fr;gap:14px}
 @media (max-width:1100px){.two{grid-template-columns:1fr}}
 .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--ink2);margin:-2px 0 8px}
 .legend i{display:inline-block;width:14px;height:10px;border-radius:3px;vertical-align:-1px;margin-right:5px}
@@ -185,7 +185,7 @@ window.pywebview = { api: {
 window.addEventListener('DOMContentLoaded', () => {
   ['btnXlsx','btnExport','btnImport'].forEach(id => { const b = document.getElementById(id); if (b) b.style.display = 'none'; });
   const st = document.createElement('style'); st.textContent = '.grid-tbl td.edit{cursor:default} .grid-tbl td.edit:hover{outline:none}'
-    + ' .status{flex-wrap:wrap;white-space:normal;word-break:normal;overflow-wrap:anywhere} .status span{white-space:normal} .card,.tiles{max-width:100%} .card{overflow-x:auto} #daily .grid-tbl{min-width:1100px} #trend svg{min-width:460px} #bars svg{min-width:560px} #types table,#under table{min-width:520px}'
+    + ' .status{flex-wrap:wrap;white-space:normal;word-break:normal;overflow-wrap:anywhere} .status span{white-space:normal} .card,.tiles{max-width:100%} .card{overflow-x:auto} #daily .grid-tbl{min-width:1100px} #trend svg{min-width:520px} #bars svg{min-width:380px} #types table,#under table{min-width:520px}'
     + ' @media (max-width:640px){.status{display:block;white-space:normal;line-height:1.5;overflow-wrap:anywhere;word-break:normal;max-width:calc(100vw - 24px);padding-right:6px;box-sizing:border-box} html,body{overflow-x:hidden} .status span{display:inline;white-space:normal} .wrap{padding:12px 10px} .tiles{grid-template-columns:1fr} .top{flex-direction:column} .actions{justify-content:flex-start} .top h1{font-size:19px} .tile .hero{font-size:30px}}';
   st.textContent += ' @media (max-width:640px){.card h2 .hint::after{content:" · 옆으로 밀어 보기 →"} #daily::before{content:"표가 넓습니다. 옆으로 밀어 보세요 →";display:block;font-size:11px;color:#8B95A3;margin-bottom:4px}}';
   document.head.appendChild(st);
@@ -275,9 +275,9 @@ function renderBars() {
   const rows = M.univs.map(u => ({ u, c: M.current[u.key] })).filter(r => r.c.ratio != null).sort((a, b) => b.c.ratio - a.c.ratio || b.c.applicants - a.c.applicants);
   if (!rows.length) { $('#bars').innerHTML = '<p class="small">데이터 없음</p>'; return; }
   const maxV = Math.max(...rows.map(r => Math.max(r.c.ratio, r.c.vs_prev ? r.c.vs_prev.prev_ratio : 0)));
-  const step = niceStep(maxV * 1.1, 4), top = Math.ceil(maxV * 1.15 / step) * step || step;
-  const W = 660, rowH = 36, L = 76, R = 120, H = rows.length * rowH + 30;
-  const x = v => L + v / top * (W - L - R);
+  const step = 1, top = 6; // x축 최대값 6 고정 (6 초과 값은 막대를 끝까지만 표시, 숫자는 실제값)
+  const W = 470, rowH = 36, L = 72, R = 64, H = rows.length * rowH + 30;
+  const x = v => L + Math.min(v, top) / top * (W - L - R);
   let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" style="display:block">';
   for (let v = 0; v <= top + 1e-9; v += step) s += '<line x1="' + x(v) + '" y1="4" x2="' + x(v) + '" y2="' + (H - 22) + '" class="grid"/><text x="' + x(v) + '" y="' + (H - 6) + '" text-anchor="middle">' + (Math.round(v * 100) / 100) + '</text>';
   s += '<line x1="' + L + '" y1="4" x2="' + L + '" y2="' + (H - 22) + '" class="axis"/>';
@@ -319,10 +319,10 @@ function renderTrend() {
   $('#trendHint').textContent = hint;
   if (!cols.length) { $('#trend').innerHTML = '<p class="small">표시할 데이터가 없습니다.</p>'; $('#trendLegend').innerHTML = ''; return; }
   const n = cols.length, maxV = Math.max(0.1, ...cols.flatMap(c => KEYS.map(k => c.values[k] || 0)));
-  const step = niceStep(maxV * 1.1, 4), top = Math.ceil(maxV * 1.2 / step) * step || step;
-  const W = 680, H = 318, L = 40, R = 16, T = 18, B = 44;
+  const step = 1, top = 6; // y축 최대값 6 고정 (6 초과 값은 막대를 끝까지만 표시, 숫자는 실제값)
+  const W = 780, H = 318, L = 40, R = 16, T = 18, B = 44;
   const gw = (W - L - R) / KEYS.length;
-  const y = v => T + (1 - v / top) * (H - T - B);
+  const y = v => T + (1 - Math.min(v, top) / top) * (H - T - B);
   let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" style="display:block">';
   for (let v = 0; v <= top + 1e-9; v += step) s += '<line x1="' + L + '" y1="' + y(v) + '" x2="' + (W - R) + '" y2="' + y(v) + '" class="grid"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + (Math.round(v * 100) / 100) + '</text>';
   s += '<line x1="' + L + '" y1="' + y(0) + '" x2="' + (W - R) + '" y2="' + y(0) + '" class="axis"/>';
