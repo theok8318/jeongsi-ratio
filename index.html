@@ -275,7 +275,7 @@ function renderBars() {
   const rows = M.univs.map(u => ({ u, c: M.current[u.key] })).filter(r => r.c.ratio != null).sort((a, b) => b.c.ratio - a.c.ratio || b.c.applicants - a.c.applicants);
   if (!rows.length) { $('#bars').innerHTML = '<p class="small">데이터 없음</p>'; return; }
   const maxV = Math.max(...rows.map(r => Math.max(r.c.ratio, r.c.vs_prev ? r.c.vs_prev.prev_ratio : 0)));
-  const step = 1, top = 6; // x축 최대값 6 고정 (6 초과 값은 막대를 끝까지만 표시, 숫자는 실제값)
+  const step = 0.5, top = 3; // x축 최대값 3 고정 (3 초과 값은 막대를 끝까지만 표시, 숫자는 실제값)
   const W = 470, rowH = 36, L = 72, R = 64, H = rows.length * rowH + 30;
   const x = v => L + Math.min(v, top) / top * (W - L - R);
   let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" style="display:block">';
@@ -319,7 +319,7 @@ function renderTrend() {
   $('#trendHint').textContent = hint;
   if (!cols.length) { $('#trend').innerHTML = '<p class="small">표시할 데이터가 없습니다.</p>'; $('#trendLegend').innerHTML = ''; return; }
   const n = cols.length, maxV = Math.max(0.1, ...cols.flatMap(c => KEYS.map(k => c.values[k] || 0)));
-  const step = 1, top = 6; // y축 최대값 6 고정 (6 초과 값은 막대를 끝까지만 표시, 숫자는 실제값)
+  const step = 0.5, top = 3; // y축 최대값 3 고정 (3 초과 값은 막대를 끝까지만 표시, 숫자는 실제값)
   const W = 780, H = 318, L = 40, R = 16, T = 18, B = 44;
   const gw = (W - L - R) / KEYS.length;
   const y = v => T + (1 - Math.min(v, top) / top) * (H - T - B);
