@@ -152,7 +152,8 @@ function _rank(M) {
   byA.forEach((k, i) => M.current[k].rank_applicants = i + 1);
 }
 async function _live() {
-  const M = await _getModel(); M._tried = Date.now(); _staleNote(M);
+  const M = await _getModel(); M._tried = Date.now();
+  M.example = true; M.stale_note = null; M.live_error = '예시 데이터 화면입니다 (실제 경쟁률 아님, 실시간 조회 중지)'; return M;
   let L = null;
   try { L = await fetch('api/live?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()); } catch (e) { L = null; }
   if (!L || !L.univs) { M.live_error = '실시간 조회 실패 (저장된 값 표시)'; return M; }
@@ -176,7 +177,7 @@ async function _live() {
   return M;
 }
 window.pywebview = { api: {
-  get_model: () => _getModel().then(M => { _staleNote(M); return M; }),
+  get_model: () => _getModel().then(M => { M.example = true; return M; }),
   refresh: _live,
   open_url: u => { window.open(u, '_blank'); return Promise.resolve(true); },
   log_js: () => Promise.resolve(true),
@@ -420,7 +421,7 @@ function renderAll() {
 // ---------- actions
 async function load() { const A = api(); if (!A) return; busy(true); try { M = await A.get_model(); renderAll(); } catch (e) { setStatus('불러오기 실패: ' + e, true); } busy(false); }
 async function refresh() { const A = api(); if (!A) { setStatus('앱 API 없음(브라우저 미리보기)', true); return; } busy(true); setStatus('8개 대학 페이지 조회 중…');
-  try { M = await A.refresh(); renderAll(); const fails = M.univs.filter(u => !M.current[u.key].ok).map(u => u.name); setStatus(M.live_error ? M.live_error + ' · 5분 뒤 다시 시도합니다' : (fails.length ? '실시간 조회 실패: ' + fails.join(', ') + ' (이전 값 표시) · 나머지는 ' + mdhm(M.collected_at) + ' 기준' : '실시간 조회 완료 ' + mdhm(M.collected_at) + (window.innerWidth > 700 ? ' · 서울 서버가 8개 대학 페이지를 즉시 읽어옴 (부담을 줄이려 1분에 한 번만 새로 읽음, 페이지 자체는 5~10분 단위 갱신)' : ' · 1분에 한 번 새로 읽음')), fails.length > 0 || !!M.live_error); }
+  try { M = await A.refresh(); renderAll(); const fails = M.univs.filter(u => !M.current[u.key].ok).map(u => u.name); setStatus(M.live_error ? M.live_error : (fails.length ? '실시간 조회 실패: ' + fails.join(', ') + ' (이전 값 표시) · 나머지는 ' + mdhm(M.collected_at) + ' 기준' : '실시간 조회 완료 ' + mdhm(M.collected_at) + (window.innerWidth > 700 ? ' · 서울 서버가 8개 대학 페이지를 즉시 읽어옴 (부담을 줄이려 1분에 한 번만 새로 읽음, 페이지 자체는 5~10분 단위 갱신)' : ' · 1분에 한 번 새로 읽음')), fails.length > 0 || !!M.live_error); }
   catch (e) { setStatus('갱신 실패: ' + e, true); } busy(false); }
 $('#btnRefresh').onclick = refresh;
 $('#btnXlsx').onclick = async () => { const A = api(); if (!A) return; try { const p = await A.save_xlsx(); setStatus('엑셀 저장: ' + p); } catch (e) { setStatus('엑셀 저장 실패: ' + e, true); } };
