@@ -172,11 +172,13 @@ def build_model(cfg, history, latest):
         else:
             c["delta_cut"] = None
         # 작년 동일 차수(D+N, 17:00) 대비
-        if N and N <= len(prev["dates"]) and prev["daily"][k][N - 1]:
-            pv, pq = prev["daily"][k][N - 1], prev["quota"][k]
+        # 올해 일수가 작년보다 길면(예: 4일 vs 3일) 작년 마지막날과 비교
+        Np = min(N, len(prev["dates"])) if N else None
+        if Np and prev["daily"][k][Np - 1]:
+            pv, pq = prev["daily"][k][Np - 1], prev["quota"][k]
             basis = today_cut if (today_cut and after_cut) else None
             this_a = basis["applicants"] if basis else a
-            c["vs_prev"] = {"day_index": N, "prev_applicants": pv, "prev_ratio": r2(pv / pq),
+            c["vs_prev"] = {"day_index": Np, "same_day": N == Np, "prev_applicants": pv, "prev_ratio": r2(pv / pq),
                             "this_applicants": this_a,
                             "basis": f"{cfg['daily_cutoff']} 기준" if basis else "현재값(작년은 16:00 기준)",
                             "diff": this_a - pv, "pct": r2((this_a / pv - 1) * 100) if pv else None}
