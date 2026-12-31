@@ -26,9 +26,9 @@
       "agency": "uway",
       "auto": true,
       "highlight": true,
-      "url": "https://ratio.uwayapply.com/Sl5KOi9yVzhOckpmJSY6Jko3ZlRm",
+      "url": "https://ratio.uwayapply.com/Sl5KOi9yVzhOckpyVzovSjdmVGY=",
       "admission_site": "https://iphak.gwangju.ac.kr/",
-      "expected_quota": 1351
+      "expected_quota": 261
     },
     {
       "key": "honam",
@@ -36,9 +36,9 @@
       "full": "호남대학교",
       "agency": "jinhak",
       "auto": true,
-      "url": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11690691.html",
+      "url": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11690731.html",
       "admission_site": "https://ipsi.honam.ac.kr/",
-      "expected_quota": 1575
+      "expected_quota": 299
     },
     {
       "key": "dongshin",
@@ -46,9 +46,9 @@
       "full": "동신대학교",
       "agency": "uway",
       "auto": true,
-      "url": "https://ratio.uwayapply.com/Sl5KOlclfCZyV2FWSmYlJjomSjdmVGY=",
+      "url": "https://ratio.uwayapply.com/Sl5KOlclfCZyV2FWSnJXOi9KN2ZUZg==",
       "admission_site": "https://ipsi.dsu.ac.kr/",
-      "expected_quota": 1431
+      "expected_quota": 489
     },
     {
       "key": "mokpo",
@@ -76,9 +76,9 @@
       "full": "광주여자대학교",
       "agency": "uway",
       "auto": true,
-      "url": "https://ratio.uwayapply.com/Sl5KOk45SmYlJjomSjdmVGY=",
+      "url": "https://ratio.uwayapply.com/Sl5KOk45SnJXOi9KN2ZUZg==",
       "admission_site": "https://ipsi.kwu.ac.kr/",
-      "expected_quota": 855
+      "expected_quota": 284
     },
     {
       "key": "nambu",
